@@ -1,0 +1,366 @@
+{
+  "id": "unit_1",
+  "name": "Unit 1",
+  "count": 4,
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "page": [
+        {
+          "title": "I am Alex",
+          "instruction": "Read the short text about Alex.",
+          "author": "Original",
+          "paragraphs": [
+            "Hello. My name is Alex. I am twenty years old. I am a student. I live in a big city.",
+            "Nice to meet you."
+          ],
+          "id": "reading_1"
+        },
+        {
+          "title": "Reading Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What is the name of the person in the text?",
+              "vn": "Tên của người trong đoạn văn là gì?",
+              "choices": [
+                "Alex",
+                "John",
+                "Mary",
+                "David"
+              ],
+              "id": "mcq_1"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "How old is Alex?",
+              "vn": "Alex bao nhiêu tuổi?",
+              "id": "short-answer_1"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "Write two sentences about yourself.",
+              "vn": "Hãy viết hai câu về bản thân bạn.",
+              "id": "paragraph_1"
+            }
+          ]
+        },
+        {
+          "title": "Greeting and Introduction",
+          "instruction": "Learn how to greet people and introduce yourself.",
+          "description": "Use am, is, are with names, ages, and jobs to introduce yourself and others.",
+          "structure": "Subject + am/is/are + noun",
+          "examples": [
+            "I am a student.",
+            "My name is Alex."
+          ],
+          "other_structure": [
+            {
+              "structure": "Subject + am/is/are + not + noun",
+              "examples": "I am not a teacher."
+            }
+          ]
+        },
+        {
+          "title": "Grammar Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Choose the correct form: I ... a student.",
+              "vn": "Chọn dạng đúng: I ... a student.",
+              "choices": [
+                "am",
+                "is",
+                "are",
+                "be"
+              ],
+              "id": "mcq_2"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Complete the sentence: My name ... John.",
+              "vn": "Hoàn thành câu: My name ... John.",
+              "id": "short-answer_2"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "Write a short paragraph introducing yourself using the grammar rule.",
+              "vn": "Viết một đoạn văn ngắn giới thiệu bản thân sử dụng quy tắc ngữ pháp.",
+              "id": "paragraph_2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "page": [
+        {
+          "title": "Interests and Hobbies",
+          "instruction": "Learn verbs for interests and abilities.",
+          "description": "Common action verbs used to talk about what we like and can do.",
+          "words": [
+            {
+              "en": "read",
+              "vi": "đọc",
+              "meaning_en": "to look at words and understand them",
+              "meaning_vn": "nhìn vào các từ và hiểu chúng"
+            },
+            {
+              "en": "swim",
+              "vi": "bơi",
+              "meaning_en": "to move through water using your body",
+              "meaning_vn": "di chuyển qua nước bằng cơ thể"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Which word means to look at words and understand them?",
+              "vn": "Từ nào có nghĩa là nhìn vào các từ và hiểu chúng?",
+              "choices": [
+                "read",
+                "swim",
+                "run",
+                "sleep"
+              ],
+              "id": "mcq_3"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Translate into English: bơi",
+              "vn": "Dịch sang tiếng Anh: bơi",
+              "id": "short-answer_3"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "Write a sentence using the word read.",
+              "vn": "Viết một câu sử dụng từ read.",
+              "id": "paragraph_3"
+            }
+          ]
+        },
+        {
+          "title": "Talking about Interests",
+          "instruction": "Learn how to talk about your hobbies.",
+          "description": "Use like plus a verb with ing to talk about hobbies.",
+          "structure": "Subject + like + verb-ing",
+          "examples": [
+            "I like reading books.",
+            "She likes swimming."
+          ],
+          "other_structure": [
+            {
+              "structure": "Subject + do/does + not + like + verb-ing",
+              "examples": "I do not like swimming."
+            }
+          ]
+        },
+        {
+          "title": "Grammar Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Choose the correct form: I like ... books.",
+              "vn": "Chọn dạng đúng: I like ... books.",
+              "choices": [
+                "reading",
+                "read",
+                "reads",
+                "to read"
+              ],
+              "id": "mcq_4"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Make this negative: I like reading.",
+              "vn": "Chuyển câu này thành phủ định: I like reading.",
+              "id": "short-answer_4"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "Write two sentences about your hobbies.",
+              "vn": "Viết hai câu về sở thích của bạn.",
+              "id": "paragraph_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "page": [
+        {
+          "title": "Adjectives for People",
+          "instruction": "Learn words to describe people.",
+          "description": "Simple adjectives to talk about appearance and personality.",
+          "words": [
+            {
+              "en": "tall",
+              "vi": "cao",
+              "meaning_en": "having a great height",
+              "meaning_vn": "có chiều cao lớn"
+            },
+            {
+              "en": "friendly",
+              "vi": "thân thiện",
+              "meaning_en": "kind and pleasant",
+              "meaning_vn": "tử tế và dễ chịu"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What does friendly mean?",
+              "vn": "Friendly có nghĩa là gì?",
+              "choices": [
+                "kind and pleasant",
+                "having a great height",
+                "very fast",
+                "not happy"
+              ],
+              "id": "mcq_5"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Translate into English: cao",
+              "vn": "Dịch sang tiếng Anh: cao",
+              "id": "short-answer_5"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "Write a sentence using the word friendly.",
+              "vn": "Viết một câu sử dụng từ friendly.",
+              "id": "paragraph_5"
+            }
+          ]
+        },
+        {
+          "title": "Describing Ourselves",
+          "instruction": "Learn how to describe your appearance and personality.",
+          "description": "Use the verb to be with adjectives to describe people.",
+          "structure": "Subject + am/is/are + adjective",
+          "examples": [
+            "I am tall.",
+            "You are friendly."
+          ],
+          "other_structure": [
+            {
+              "structure": "Subject + am/is/are + not + adjective",
+              "examples": "I am not tall."
+            }
+          ]
+        },
+        {
+          "title": "Grammar Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Choose the correct sentence:",
+              "vn": "Chọn câu đúng:",
+              "choices": [
+                "I am tall.",
+                "I tall am.",
+                "Am I tall",
+                "Tall am I."
+              ],
+              "id": "mcq_6"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Make a sentence using friendly and you.",
+              "vn": "Tạo một câu sử dụng friendly và you.",
+              "id": "short-answer_6"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "Write two sentences describing yourself.",
+              "vn": "Viết hai câu miêu tả bản thân bạn.",
+              "id": "paragraph_6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "page": [
+        {
+          "title": "Short Conversation",
+          "instruction": "Listen to the conversation.",
+          "passage": "Hello. My name is Anna. What is your name? Hi Anna. I am Tom. Nice to meet you Tom.",
+          "speed": 0.8,
+          "gender": "female",
+          "id": "listening_1"
+        },
+        {
+          "title": "Listening Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What is the woman's name?",
+              "vn": "Tên của người phụ nữ là gì?",
+              "choices": [
+                "Anna",
+                "Tom",
+                "Mary",
+                "Alex"
+              ],
+              "id": "mcq_7"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Who says Hi Anna?",
+              "vn": "Ai nói Hi Anna?",
+              "id": "short-answer_7"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "Write a short reply to the conversation.",
+              "vn": "Viết một câu trả lời ngắn cho đoạn hội thoại.",
+              "id": "paragraph_7"
+            }
+          ]
+        },
+        {
+          "title": "Writing Practice",
+          "questions": [
+            {
+              "questionType": "paragraph",
+              "question": "Write a short introduction about yourself with your name, age, and hobbies.",
+              "vn": "Viết một bài giới thiệu ngắn về bản thân bao gồm tên, tuổi và sở thích.",
+              "id": "paragraph_8"
+            }
+          ]
+        },
+        {
+          "title": "Name Card Project",
+          "instruction": "Create your own name card.",
+          "presentation": {
+            "goal": "Make a name card on paper",
+            "tips": [
+              "Keep the text short",
+              "Use clear letters"
+            ]
+          },
+          "vn": "Tạo thẻ tên của riêng bạn.",
+          "planning": {
+            "goal": "Write down your personal information",
+            "steps": [
+              "Write your full name",
+              "Write your age and city",
+              "Add one hobby"
+            ]
+          },
+          "id": "project_1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "id": "unit_7",
+  "name": "Unit 7",
+  "count": 4,
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "page": [
+        {
+          "title": "My daily life",
+          "instruction": "Read the text about daily life",
+          "author": "Original",
+          "paragraphs": [
+            "I wake up at six every morning. I eat breakfast with my family. Then, I go to school by bus.",
+            "In the afternoon, I study English and play football with my friends. I go to sleep early at night."
+          ],
+          "id": "reading_1"
+        },
+        {
+          "title": "Reading Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What time does the speaker wake up?",
+              "vn": "Mấy giờ người nói thức dậy?",
+              "choices": [
+                "at five",
+                "at six",
+                "at seven",
+                "at eight"
+              ],
+              "id": "mcq_1"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "How does the speaker go to school?",
+              "vn": "Người nói đến trường bằng cách nào?",
+              "id": "short-answer_1"
+            }
+          ]
+        },
+        {
+          "title": "Present Simple",
+          "instruction": "Learn how to use the present simple tense",
+          "description": "We use the present simple to talk about habits, daily routines, and general facts.",
+          "structure": "Subject + verb (base form or -s/-es) + object",
+          "examples": [
+            "I wake up at six.",
+            "She plays football."
+          ],
+          "other_structure": [
+            {
+              "structure": "Subject + do/does + not + verb",
+              "examples": "I do not eat fish."
+            }
+          ]
+        },
+        {
+          "title": "Grammar Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Which sentence uses the present simple correctly?",
+              "vn": "Câu nào sử dụng thì hiện tại đơn chính xác?",
+              "choices": [
+                "He wake up early.",
+                "He wakes up early.",
+                "He is wake up early.",
+                "He waking up early."
+              ],
+              "id": "mcq_2"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Write the negative form of: I like milk.",
+              "vn": "Viết dạng phủ định của câu: I like milk.",
+              "id": "short-answer_2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "page": [
+        {
+          "title": "Break time right now",
+          "instruction": "Read about what is happening right now",
+          "author": "Original",
+          "paragraphs": [
+            "It is break time at school right now. The students are standing in the yard.",
+            "Some boys are playing football, and a few girls are reading books under the tree."
+          ],
+          "id": "reading_2"
+        },
+        {
+          "title": "Reading Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What are the students doing right now?",
+              "vn": "Học sinh đang làm gì ngay bây giờ?",
+              "choices": [
+                "studying in class",
+                "standing in the yard",
+                "eating lunch",
+                "going home"
+              ],
+              "id": "mcq_3"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Where are the girls reading books?",
+              "vn": "Các bạn nữ đang đọc sách ở đâu?",
+              "id": "short-answer_3"
+            }
+          ]
+        },
+        {
+          "title": "Present Continuous",
+          "instruction": "Learn how to use the present continuous tense",
+          "description": "We use the present continuous to talk about actions happening right now.",
+          "structure": "Subject + am/is/are + verb-ing",
+          "examples": [
+            "I am reading a book.",
+            "They are playing football."
+          ],
+          "other_structure": [
+            {
+              "structure": "Subject + am/is/are + not + verb-ing",
+              "examples": "She is not sleeping."
+            }
+          ]
+        },
+        {
+          "title": "Grammar Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Choose the correct present continuous form.",
+              "vn": "Chọn dạng hiện tại tiếp diễn đúng.",
+              "choices": [
+                "She is read a book.",
+                "She are reading a book.",
+                "She is reading a book.",
+                "She reading a book."
+              ],
+              "id": "mcq_4"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Make a sentence with: we / play / football / now.",
+              "vn": "Đặt câu với từ gợi ý: we / play / football / now.",
+              "id": "short-answer_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "page": [
+        {
+          "title": "My daily life",
+          "instruction": "Listen to the audio about daily life",
+          "passage": "Hello. My name is Anna. Every day, I get up at seven o'clock. I eat toast and drink milk for breakfast. Then, I walk to school with my brother.",
+          "speed": 0.8,
+          "gender": "female",
+          "id": "listening_1"
+        },
+        {
+          "title": "Listening Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What time does Anna get up every day?",
+              "vn": "Mấy giờ Anna thức dậy mỗi ngày?",
+              "choices": [
+                "at six",
+                "at seven",
+                "at eight",
+                "at nine"
+              ],
+              "id": "mcq_5"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Who does Anna walk to school with?",
+              "vn": "Anna đi bộ đến trường cùng với ai?",
+              "id": "short-answer_5"
+            }
+          ]
+        },
+        {
+          "title": "It is dinner time",
+          "instruction": "Listen to the audio about dinner time",
+          "passage": "Look at my family. It is six o'clock in the evening. We are sitting at the table. My mother is cooking soup, and my father is reading the news.",
+          "speed": 0.8,
+          "gender": "male",
+          "id": "listening_2"
+        },
+        {
+          "title": "Listening Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What is the mother doing?",
+              "vn": "Mẹ đang làm gì?",
+              "choices": [
+                "cooking soup",
+                "reading the news",
+                "eating dinner",
+                "sleeping"
+              ],
+              "id": "mcq_6"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "What time is it in the story?",
+              "vn": "Mấy giờ trong câu chuyện?",
+              "id": "short-answer_6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "page": [
+        {
+          "title": "Writing a story",
+          "instruction": "Write a short story using present simple and present continuous",
+          "presentation": {
+            "goal": "Share your story with the class",
+            "tips": [
+              "Every morning, my friend...",
+              "Right now, he or she is..."
+            ]
+          },
+          "vn": "Viết một câu chuyện ngắn sử dụng thì hiện tại đơn và hiện tại tiếp diễn",
+          "planning": {
+            "goal": "Review descriptive language, present simple and present continuous",
+            "steps": [
+              "Choose a main character for your story",
+              "Describe what the character does every day",
+              "Describe what the character is doing right now"
+            ]
+          },
+          "id": "project_1"
+        }
+      ]
+    }
+  ]
+}

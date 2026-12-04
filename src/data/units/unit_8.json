@@ -1,0 +1,224 @@
+{
+  "id": "unit_8",
+  "name": "Unit 8",
+  "count": 4,
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "page": [
+        {
+          "title": "My yesterday",
+          "instruction": "Read the text about yesterday",
+          "author": "Original",
+          "paragraphs": [
+            "Yesterday was a busy day for me. I woke up early in the morning and ate breakfast at seven. Then I went to work by bus and stayed there until five in the evening. In the evening, I cooked dinner and watched a movie."
+          ],
+          "id": "reading_1"
+        },
+        {
+          "title": "Reading Check",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What time did the writer eat breakfast?",
+              "vn": "Tac gia an sang luc may gio?",
+              "choices": [
+                "At six",
+                "At seven",
+                "At eight",
+                "At nine"
+              ],
+              "id": "mcq_1"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "How did the writer go to work?",
+              "vn": "Tac gia di lam bang phuong tien gi?",
+              "id": "short-answer_1"
+            }
+          ]
+        },
+        {
+          "title": "Verbs in the Past Tense",
+          "instruction": "Learn these past tense verbs",
+          "description": "Verbs change their form to talk about the past.",
+          "words": [
+            {
+              "en": "went",
+              "vi": "da di",
+              "meaning_en": "To move from one place to another in the past",
+              "meaning_vn": "Di den mot noi nao do trong qua khu"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary Check",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What is the past form of go?",
+              "vn": "Dang qua khu cua tu go la gi?",
+              "choices": [
+                "go",
+                "goes",
+                "went",
+                "going"
+              ],
+              "id": "mcq_2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "page": [
+        {
+          "title": "Past Simple",
+          "instruction": "Learn how to make past simple sentences",
+          "description": "Use the past simple to talk about actions finished in the past.",
+          "structure": "Subject + past verb + object",
+          "examples": [
+            "I played football yesterday.",
+            "She visited her friend."
+          ],
+          "other_structure": [
+            {
+              "structure": "Subject + did not + verb",
+              "examples": "I did not play football."
+            }
+          ]
+        },
+        {
+          "title": "Grammar Check",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Which sentence is in the past simple?",
+              "vn": "Cau nao o thi qua khu don?",
+              "choices": [
+                "I play football.",
+                "I played football.",
+                "I am playing football.",
+                "I will play football."
+              ],
+              "id": "mcq_3"
+            }
+          ]
+        },
+        {
+          "title": "Past Words",
+          "instruction": "Learn words for past time and ability",
+          "description": "These words help you talk about past times and abilities.",
+          "words": [
+            {
+              "en": "could",
+              "vi": "da co the",
+              "meaning_en": "Past of can, showing ability in the past",
+              "meaning_vn": "Chi kha nang trong qua khu"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary Check",
+          "questions": [
+            {
+              "questionType": "short-answer",
+              "question": "What is the past form of can?",
+              "vn": "Dang qua khu cua can la gi?",
+              "id": "short-answer_2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "page": [
+        {
+          "title": "My yesterday",
+          "instruction": "Listen to the audio about yesterday",
+          "passage": "Yesterday I stayed at home. I cleaned my room and read a book in the afternoon.",
+          "speed": 0.8,
+          "gender": "female",
+          "id": "listening_1"
+        },
+        {
+          "title": "Listening Check",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Where did the speaker stay yesterday?",
+              "vn": "Nguoi noi da o dau hom qua?",
+              "choices": [
+                "At home",
+                "At work",
+                "At school",
+                "At the park"
+              ],
+              "id": "mcq_4"
+            }
+          ]
+        },
+        {
+          "title": "Describing Things in the Past",
+          "instruction": "Learn to describe past states",
+          "description": "Use was and were to describe things in the past.",
+          "structure": "Subject + was/were + adjective",
+          "examples": [
+            "The weather was nice.",
+            "They were happy."
+          ],
+          "other_structure": [
+            {
+              "structure": "Subject + was/were not + adjective",
+              "examples": "The weather was not cold."
+            }
+          ]
+        },
+        {
+          "title": "Grammar Check",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Choose the correct past form for he.",
+              "vn": "Chon dang qua khu dung cho he.",
+              "choices": [
+                "was",
+                "were",
+                "is",
+                "are"
+              ],
+              "id": "mcq_5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "page": [
+        {
+          "title": "Describe Your Past",
+          "instruction": "Prepare and write about your past experiences",
+          "presentation": {
+            "goal": "Describing your past",
+            "tips": [
+              "Use past tense verbs.",
+              "Yesterday I went..."
+            ]
+          },
+          "vn": "Mieu ta qua khu cua ban",
+          "planning": {
+            "goal": "Review past language",
+            "steps": [
+              "Think about last week.",
+              "Write down three things you did."
+            ]
+          },
+          "id": "project_1"
+        }
+      ]
+    }
+  ]
+}

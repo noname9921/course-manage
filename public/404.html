@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecting</title>
+    <script>
+      const routes = new Set(["curriculum", "homework", "schedule", "unit", "material", "admin"])
+      const parts = location.pathname.split("/").filter(Boolean)
+      const hasProjectBase = parts.length > 0 && !routes.has(parts[0])
+      const base = hasProjectBase ? `/${parts.shift()}` : ""
+      const route = `/${parts.join("/")}${location.search}${location.hash}`
+      location.replace(`${base}/?p=${encodeURIComponent(route)}`)
+    </script>
+  </head>
+  <body></body>
+</html>

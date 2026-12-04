@@ -1,0 +1,256 @@
+{
+  "id": "unit_4",
+  "name": "Unit 4",
+  "count": 4,
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "page": [
+        {
+          "title": "Nature is beautiful",
+          "instruction": "Read the short passage about nature.",
+          "author": "Original",
+          "paragraphs": [
+            "Nature is very beautiful. We can see green trees and tall mountains every day. Blue rivers go through the green grass.",
+            "The small flowers are red and yellow. Animals live in the forest and birds sing in the sky."
+          ],
+          "id": "reading_1"
+        },
+        {
+          "title": "Reading Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What color are the trees?",
+              "vn": "Cây có màu gì?",
+              "choices": [
+                "Green",
+                "Red",
+                "Blue",
+                "Yellow"
+              ],
+              "id": "mcq_1"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Where do birds sing?",
+              "vn": "Chim hót ở đâu?",
+              "id": "short-answer_1"
+            }
+          ]
+        },
+        {
+          "title": "Descriptive Language",
+          "instruction": "Learn new words to describe things.",
+          "description": "Adjectives help us describe how things look.",
+          "words": [
+            {
+              "en": "tall",
+              "vi": "cao",
+              "meaning_en": "having a great height",
+              "meaning_vn": "có chiều cao lớn"
+            },
+            {
+              "en": "green",
+              "vi": "màu xanh lá",
+              "meaning_en": "the color of grass and leaves",
+              "meaning_vn": "màu của cỏ và lá cây"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What is the meaning of tall?",
+              "vn": "Tall nghĩa là gì?",
+              "choices": [
+                "having a great height",
+                "very small",
+                "cold water",
+                "slow animal"
+              ],
+              "id": "mcq_2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "page": [
+        {
+          "title": "Describing Things",
+          "instruction": "Learn how to use adjectives with nouns.",
+          "description": "Put the adjective before the noun to describe it.",
+          "structure": "Subject + be + adjective + noun",
+          "examples": [
+            "This is a tall tree.",
+            "The river is blue."
+          ],
+          "other_structure": [
+            {
+              "structure": "Subject + be + not + adjective",
+              "examples": "The tree is not small."
+            }
+          ]
+        },
+        {
+          "title": "Grammar Practice",
+          "questions": [
+            {
+              "questionType": "short-answer",
+              "question": "Complete the sentence: This is a ... tree.",
+              "vn": "Hoàn thành câu: Đây là một cây cao.",
+              "id": "short-answer_2"
+            }
+          ]
+        },
+        {
+          "title": "Demonstratives and Pronouns",
+          "instruction": "Learn about demonstratives and subject objects.",
+          "description": "Use this and that for singular, these and those for plural.",
+          "words": [
+            {
+              "en": "this",
+              "vi": "cái này",
+              "meaning_en": "used to point to a singular thing close to you",
+              "meaning_vn": "dùng để chỉ một vật ở gần"
+            },
+            {
+              "en": "that",
+              "vi": "cái kia",
+              "meaning_en": "used to point to a singular thing far from you",
+              "meaning_vn": "dùng để chỉ một vật ở xa"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Which word is for a single thing near you?",
+              "vn": "Từ nào dùng cho một vật ở gần bạn?",
+              "choices": [
+                "this",
+                "that",
+                "those",
+                "they"
+              ],
+              "id": "mcq_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "page": [
+        {
+          "title": "Using Demonstratives",
+          "instruction": "Practice using demonstratives and descriptions.",
+          "description": "Combine demonstratives with adjectives to talk about things.",
+          "structure": "Demonstrative + be + adjective + noun",
+          "examples": [
+            "This is a green leaf.",
+            "Those are tall mountains."
+          ],
+          "other_structure": [
+            {
+              "structure": "Demonstrative + be + not + noun",
+              "examples": "That is not a flower."
+            }
+          ]
+        },
+        {
+          "title": "Grammar Practice",
+          "questions": [
+            {
+              "questionType": "short-answer",
+              "question": "Translate into English: Kia là một dòng sông xanh.",
+              "vn": "Dịch sang tiếng Anh: Kia là một dòng sông xanh.",
+              "id": "short-answer_3"
+            }
+          ]
+        },
+        {
+          "title": "Nature is Beautiful Audio",
+          "instruction": "Listen to the description of nature.",
+          "passage": "Look at this big tree. The leaves are green and the sky is blue. That river is very long.",
+          "speed": 0.8,
+          "gender": "female",
+          "id": "listening_1"
+        },
+        {
+          "title": "Listening Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What color is the sky in the audio?",
+              "vn": "Bầu trời trong bài nghe có màu gì?",
+              "choices": [
+                "blue",
+                "red",
+                "yellow",
+                "green"
+              ],
+              "id": "mcq_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "page": [
+        {
+          "title": "Room Description",
+          "instruction": "Listen to the room description.",
+          "passage": "This is my room. There is a small table and a red chair. Those books are on the desk.",
+          "speed": 0.8,
+          "gender": "male",
+          "id": "listening_2"
+        },
+        {
+          "title": "Listening Questions",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What color is the chair?",
+              "vn": "Cái ghế màu gì?",
+              "choices": [
+                "red",
+                "blue",
+                "green",
+                "yellow"
+              ],
+              "id": "mcq_5"
+            }
+          ]
+        },
+        {
+          "title": "Drawing Things",
+          "instruction": "Draw things from a description.",
+          "presentation": {
+            "goal": "Drawing things from a description",
+            "tips": [
+              "Listen to the description carefully",
+              "Draw what you hear"
+            ]
+          },
+          "vn": "Vẽ các đồ vật từ phần mô tả.",
+          "planning": {
+            "goal": "revision on adjectives and demonstratives",
+            "steps": [
+              "Review words for colors and sizes.",
+              "Practice sentences with this and that."
+            ]
+          },
+          "id": "project_1"
+        }
+      ]
+    }
+  ]
+}

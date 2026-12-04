@@ -1,0 +1,378 @@
+{
+  "id": "unit_3",
+  "name": "Unit 3",
+  "count": 4,
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "page": [
+        {
+          "title": "How my friends look",
+          "instruction": "Read the text about friend appearances",
+          "author": "Original",
+          "paragraphs": [
+            "My best friend Anna has long dark hair and blue eyes. She is tall and very kind. My other friend Mark has short brown hair and wears glasses."
+          ],
+          "id": "reading_1"
+        },
+        {
+          "title": "Reading Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What color are Anna eyes?",
+              "vn": "Mắt của Anna màu gì?",
+              "choices": [
+                "Blue",
+                "Green",
+                "Brown",
+                "Black"
+              ],
+              "id": "mcq_1"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Who wears glasses?",
+              "vn": "Ai đeo kính?",
+              "id": "short-answer_1"
+            },
+            {
+              "questionType": "mcq",
+              "question": "What kind of hair does Mark have?",
+              "vn": "Mark có kiểu tóc gì?",
+              "choices": [
+                "Short brown hair",
+                "Long dark hair",
+                "Curly blonde hair",
+                "No hair"
+              ],
+              "id": "mcq_2"
+            }
+          ]
+        },
+        {
+          "title": "Adjectives to describe people",
+          "instruction": "Learn words to talk about how people look",
+          "description": "Words used for describing hair, height, and general appearance.",
+          "words": [
+            {
+              "en": "tall",
+              "vi": "cao",
+              "meaning_en": "having a great height",
+              "meaning_vn": "có chiều cao lớn"
+            },
+            {
+              "en": "short",
+              "vi": "thấp",
+              "meaning_en": "measuring a small distance from top to bottom",
+              "meaning_vn": "có khoảng cách từ đầu đến chân nhỏ"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Which word is the opposite of tall?",
+              "vn": "Từ nào trái nghĩa với từ tall?",
+              "choices": [
+                "short",
+                "long",
+                "big",
+                "small"
+              ],
+              "id": "mcq_3"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "What does tall mean in Vietnamese?",
+              "vn": "Từ tall nghĩa là gì trong tiếng Việt?",
+              "id": "short-answer_2"
+            }
+          ]
+        },
+        {
+          "title": "Describing people",
+          "instruction": "Learn how to use be and have for descriptions",
+          "description": "Use subject plus am, is, are for traits, and have, has for hair and eyes.",
+          "structure": "Subject + am/is/are + adjective OR Subject + have/has + noun",
+          "examples": [
+            "She is tall.",
+            "He has short hair."
+          ],
+          "other_structure": [
+            {
+              "structure": "Subject + am/is/are + not + adjective",
+              "examples": "She is not short."
+            }
+          ]
+        },
+        {
+          "title": "Grammar Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Choose the correct sentence.",
+              "vn": "Chọn câu đúng.",
+              "choices": [
+                "She is tall.",
+                "She are tall.",
+                "She am tall.",
+                "She be tall."
+              ],
+              "id": "mcq_4"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Fix this sentence: He have brown hair.",
+              "vn": "Sửa câu này: He have brown hair.",
+              "id": "short-answer_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "page": [
+        {
+          "title": "Adjectives to describe feelings",
+          "instruction": "Learn words for emotions",
+          "description": "Words that describe how a person feels inside.",
+          "words": [
+            {
+              "en": "happy",
+              "vi": "vui vẻ",
+              "meaning_en": "feeling pleasure and enjoyment",
+              "meaning_vn": "cảm thấy vui sướng và thích thú"
+            },
+            {
+              "en": "sad",
+              "vi": "buồn",
+              "meaning_en": "feeling unhappy",
+              "meaning_vn": "cảm thấy không vui"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Which word means feeling unhappy?",
+              "vn": "Từ nào có nghĩa là cảm thấy không vui?",
+              "choices": [
+                "sad",
+                "happy",
+                "tall",
+                "short"
+              ],
+              "id": "mcq_5"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Translate happy into Vietnamese.",
+              "vn": "Dịch từ happy sang tiếng Việt.",
+              "id": "short-answer_4"
+            }
+          ]
+        },
+        {
+          "title": "Describing feelings",
+          "instruction": "Learn how to express emotions using the verb to be",
+          "description": "Use subject plus be and an emotion adjective.",
+          "structure": "Subject + am/is/are + feeling adjective",
+          "examples": [
+            "I am happy today.",
+            "They are sad."
+          ],
+          "other_structure": [
+            {
+              "structure": "Am/Is/Are + subject + feeling adjective?",
+              "examples": "Are you happy?"
+            }
+          ]
+        },
+        {
+          "title": "Grammar Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Which sentence is a question?",
+              "vn": "Câu nào là câu hỏi?",
+              "choices": [
+                "Are you happy?",
+                "You are happy.",
+                "You happy are.",
+                "Happy you are."
+              ],
+              "id": "mcq_6"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Make a sentence with is and sad.",
+              "vn": "Đặt một câu với is và sad.",
+              "id": "short-answer_5"
+            }
+          ]
+        },
+        {
+          "title": "Writing Practice",
+          "questions": [
+            {
+              "questionType": "paragraph",
+              "question": "Write two sentences about your appearance and how you feel today.",
+              "vn": "Viết hai câu về vẻ bề ngoài của bạn và cảm xúc của bạn hôm nay.",
+              "id": "paragraph_1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "page": [
+        {
+          "title": "Complimenting people",
+          "instruction": "Listen to people saying nice things",
+          "passage": "You look great today. I love your red jacket and your happy smile.",
+          "speed": 0.8,
+          "gender": "female",
+          "id": "listening_1"
+        },
+        {
+          "title": "Listening Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What color is the jacket in the audio?",
+              "vn": "Áo khoác trong đoạn ghi âm màu gì?",
+              "choices": [
+                "Red",
+                "Blue",
+                "Green",
+                "Black"
+              ],
+              "id": "mcq_7"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "What did the speaker love besides the jacket?",
+              "vn": "Người nói thích điều gì ngoài chiếc áo khoác?",
+              "id": "short-answer_6"
+            }
+          ]
+        },
+        {
+          "title": "Adjectives revision",
+          "instruction": "Review appearance and feeling words",
+          "description": "Practice words for looks and emotions together.",
+          "words": [
+            {
+              "en": "great",
+              "vi": "tuyệt vời",
+              "meaning_en": "very good",
+              "meaning_vn": "rất tốt"
+            },
+            {
+              "en": "nice",
+              "vi": "đẹp, dễ thương",
+              "meaning_en": "pleasant and enjoyable",
+              "meaning_vn": "dễ chịu và đáng yêu"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What does great mean?",
+              "vn": "Great nghĩa là gì?",
+              "choices": [
+                "very good",
+                "very bad",
+                "small",
+                "sad"
+              ],
+              "id": "mcq_8"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Translate nice into Vietnamese.",
+              "vn": "Dịch từ nice sang tiếng Việt.",
+              "id": "short-answer_7"
+            }
+          ]
+        },
+        {
+          "title": "Describing people or feelings revision",
+          "instruction": "Review structure patterns for looks and feelings",
+          "description": "Combine appearance and emotion descriptions in sentences.",
+          "structure": "Subject + am/is/are + adjective AND subject + am/is/are + adjective",
+          "examples": [
+            "She is tall and happy.",
+            "He is short and sad."
+          ],
+          "other_structure": [
+            {
+              "structure": "Subject + is + adjective, but subject + is + adjective",
+              "examples": "He is tall, but he is sad."
+            }
+          ]
+        },
+        {
+          "title": "Grammar Practice",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Choose the correct combined sentence.",
+              "vn": "Chọn câu ghép đúng.",
+              "choices": [
+                "She is tall and happy.",
+                "She tall and happy is.",
+                "Is she tall and happy.",
+                "She be tall and happy."
+              ],
+              "id": "mcq_9"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Write a sentence using but.",
+              "vn": "Viết một câu sử dụng từ but.",
+              "id": "short-answer_8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "page": [
+        {
+          "title": "Story Role Project",
+          "instruction": "Prepare and present your role in a story",
+          "presentation": {
+            "goal": "making a role in a story",
+            "tips": [
+              "Say hello as your character",
+              "Describe your appearance and feelings",
+              "Speak clearly and smile"
+            ]
+          },
+          "vn": "Thực hiện và trình bày vai diễn trong một câu chuyện",
+          "planning": {
+            "goal": "making a role in a story",
+            "steps": [
+              "Choose a character from a simple story",
+              "Write down their looks and feelings",
+              "Practice saying your lines"
+            ]
+          },
+          "id": "project_1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Poppins', sans-serif;
+  --font-vi: 'Be Vietnam Pro', sans-serif;
+}
+
+@layer base {
+  :lang(vi) {
+    font-family: var(--font-vi);
+  }
+}
+
+@layer components {
+  .slider {
+    @apply w-full appearance-none bg-transparent;
+  }
+
+  .slider::-webkit-slider-runnable-track {
+    @apply h-2 rounded-full bg-sky-200 border-2 border-sky-300;
+  }
+
+  .slider::-webkit-slider-thumb {
+    @apply appearance-none size-[18px] -mt-[6px] rounded-full bg-white border-2 border-sky-300;
+  }
+
+  .slider::-moz-range-track {
+    @apply h-1.5 rounded-full bg-gray-300;
+  }
+
+  .slider::-moz-range-thumb {
+    @apply size-[18px] border-none rounded-full bg-indigo-600;
+  }
+}
+
+@theme {
+  --color-sky-150: color-mix(in oklch, var(--color-sky-100), var(--color-sky-200));
+}
