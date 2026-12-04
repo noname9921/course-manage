@@ -11,30 +11,36 @@
           "instruction": "Read the text about nature.",
           "author": "Original",
           "paragraphs": [
-            "The forest is green and quiet. The trees are very tall. The river is blue and cold. Nature is beautiful and peaceful."
+            "The forest is green and quiet. The tall trees are very old. The blue river is cold and fast. I love the beautiful sun in the morning."
           ],
           "id": "reading_1"
         },
         {
-          "title": "Check your understanding",
+          "title": "Reading Check",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "What color is the river?",
-              "vn": "Con sông có màu gì?",
+              "question": "What color is the forest?",
+              "vn": "Khu rừng có màu gì?",
               "choices": [
                 "Green",
                 "Blue",
-                "Tall",
-                "Quiet"
+                "Red",
+                "Yellow"
               ],
               "id": "mcq_1"
             },
             {
               "questionType": "short-answer",
-              "question": "How are the trees described?",
-              "vn": "Những cái cây được mô tả như thế nào?",
+              "question": "How is the river?",
+              "vn": "Con sông như thế nào?",
               "id": "short-answer_1"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "Describe the sun in the morning.",
+              "vn": "Hãy mô tả mặt trời vào buổi sáng.",
+              "id": "paragraph_1"
             }
           ]
         }
@@ -49,39 +55,51 @@
           "description": "These words help you describe things around you.",
           "words": [
             {
-              "en": "Beautiful",
-              "vi": "Đẹp",
-              "meaning_en": "Very nice to look at",
-              "meaning_vn": "Rất đẹp khi nhìn vào"
+              "en": "Tall",
+              "vi": "Cao",
+              "meaning_en": "Having a great height",
+              "meaning_vn": "Có chiều cao lớn"
             },
             {
               "en": "Quiet",
               "vi": "Yên tĩnh",
-              "meaning_en": "With no noise",
-              "meaning_vn": "Không có tiếng ồn"
+              "meaning_en": "Making very little noise",
+              "meaning_vn": "Không gây ra nhiều tiếng ồn"
+            },
+            {
+              "en": "Fast",
+              "vi": "Nhanh",
+              "meaning_en": "Moving with high speed",
+              "meaning_vn": "Di chuyển với tốc độ cao"
             }
           ]
         },
         {
-          "title": "Practice vocabulary",
+          "title": "Vocabulary Check",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "What is the opposite of noisy?",
-              "vn": "Từ nào trái nghĩa với ồn ào?",
+              "question": "Which word means having great height?",
+              "vn": "Từ nào có nghĩa là có chiều cao lớn?",
               "choices": [
-                "Beautiful",
-                "Quiet",
                 "Tall",
-                "Blue"
+                "Quiet",
+                "Fast",
+                "Cold"
               ],
               "id": "mcq_2"
             },
             {
               "questionType": "short-answer",
-              "question": "Write a sentence using the word beautiful.",
-              "vn": "Viết một câu sử dụng từ beautiful.",
+              "question": "Is a quiet place loud?",
+              "vn": "Một nơi yên tĩnh có ồn ào không?",
               "id": "short-answer_2"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "Write a sentence using the word fast.",
+              "vn": "Viết một câu sử dụng từ fast.",
+              "id": "paragraph_2"
             }
           ]
         }
@@ -93,26 +111,26 @@
         {
           "title": "Using demonstratives",
           "instruction": "Learn how to use this, that, these, and those.",
-          "description": "Use this and these for things near you. Use that and those for things far away.",
-          "structure": "This/That + is + noun / These/Those + are + noun",
+          "description": "Use these words to point to things near or far from you.",
+          "structure": "Demonstrative + noun + is/are",
           "examples": [
-            "This is my book.",
-            "Those are tall trees."
+            "This book is new.",
+            "Those trees are tall."
           ],
           "other_structure": [
             {
-              "structure": "Negative: This/That + is not + noun",
-              "examples": "That is not my bag."
+              "structure": "Negative: Demonstrative + is/are + not + noun",
+              "examples": "That is not my pen."
             }
           ]
         },
         {
-          "title": "Grammar practice",
+          "title": "Grammar Check",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Which word do you use for one thing near you?",
-              "vn": "Bạn dùng từ nào cho một vật ở gần?",
+              "question": "Which word is for one thing near you?",
+              "vn": "Từ nào dùng cho một vật ở gần bạn?",
               "choices": [
                 "This",
                 "That",
@@ -123,9 +141,15 @@
             },
             {
               "questionType": "short-answer",
-              "question": "Complete the sentence: ___ are my pens (near me).",
-              "vn": "Hoàn thành câu: ___ are my pens (ở gần tôi).",
+              "question": "What is the plural of this?",
+              "vn": "Số nhiều của this là gì?",
               "id": "short-answer_3"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "Write a sentence about a thing far from you.",
+              "vn": "Viết một câu về một vật ở xa bạn.",
+              "id": "paragraph_3"
             }
           ]
         }
@@ -137,38 +161,56 @@
         {
           "title": "Nature is beautiful",
           "instruction": "Listen to the description of nature.",
-          "passage": "Look at this forest. It is green. Look at those trees. They are very tall. Nature is beautiful.",
+          "passage": "This is a beautiful park. The trees are tall and green. That is a small bird in the tree. These flowers are very pretty. Those clouds are white and soft.",
           "speed": 0.5,
           "gender": "female",
           "id": "listening_1"
         },
         {
-          "title": "Listening check",
+          "title": "Listening Check",
           "questions": [
             {
+              "questionType": "mcq",
+              "question": "What are the trees like?",
+              "vn": "Những cái cây như thế nào?",
+              "choices": [
+                "Tall and green",
+                "Small and blue",
+                "Fast and cold",
+                "Old and quiet"
+              ],
+              "id": "mcq_4"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Where is the bird?",
+              "vn": "Con chim ở đâu?",
+              "id": "short-answer_4"
+            },
+            {
               "questionType": "paragraph",
-              "question": "Describe the forest in your own words.",
-              "vn": "Mô tả khu rừng bằng ngôn ngữ của riêng bạn.",
-              "id": "paragraph_1"
+              "question": "Describe the clouds in the listening passage.",
+              "vn": "Mô tả những đám mây trong bài nghe.",
+              "id": "paragraph_4"
             }
           ]
         },
         {
-          "title": "Drawing from description",
-          "instruction": "Draw objects based on a description.",
+          "title": "Drawing things from a description",
+          "instruction": "Draw objects based on a partner's description.",
           "presentation": {
-            "goal": "Draw a picture and describe it",
+            "goal": "Draw a picture from a description",
             "tips": [
-              "Use This is a...",
-              "Use It is (adjective)..."
+              "Use this is a...",
+              "Use that is a..."
             ]
           },
-          "vn": "Vẽ các đồ vật dựa trên mô tả.",
+          "vn": "Vẽ các đồ vật dựa trên mô tả của bạn mình.",
           "planning": {
             "goal": "Review adjectives and demonstratives",
             "steps": [
-              "List three adjectives",
-              "Write two sentences with demonstratives"
+              "List five adjectives",
+              "Practice demonstrative sentences"
             ]
           },
           "id": "project_1"

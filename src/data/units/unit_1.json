@@ -8,10 +8,10 @@
       "page": [
         {
           "title": "Who am I?",
-          "instruction": "Read the text about Alex.",
+          "instruction": "Read the short text about Alex.",
           "author": "Original",
           "paragraphs": [
-            "Hello, I am Alex. I am twenty years old. I am a student in Hanoi. I am happy to meet you."
+            "Hello, my name is Alex. I am from Vietnam. I am a student. I am happy to meet you."
           ],
           "id": "reading_1"
         },
@@ -24,34 +24,34 @@
               "vn": "Tên của người này là gì?",
               "choices": [
                 "Alex",
-                "Hanoi",
-                "Student",
-                "Twenty"
+                "Ben",
+                "Nam",
+                "Mai"
               ],
               "id": "mcq_1"
             },
             {
               "questionType": "short-answer",
-              "question": "How old is Alex?",
-              "vn": "Alex bao nhiêu tuổi?",
+              "question": "Where is Alex from?",
+              "vn": "Alex đến từ đâu?",
               "id": "short-answer_1"
             },
             {
               "questionType": "short-answer",
-              "question": "Where does Alex live?",
-              "vn": "Alex sống ở đâu?",
+              "question": "What does Alex do?",
+              "vn": "Alex làm nghề gì?",
               "id": "short-answer_2"
             }
           ]
         },
         {
-          "title": "Greeting and Introduction",
-          "instruction": "Learn how to introduce yourself.",
-          "description": "Use these phrases to say hello and tell people your name.",
-          "structure": "Subject + am/is/are + name/age/job",
+          "title": "Greetings and Introductions",
+          "instruction": "Learn how to say hello and introduce yourself.",
+          "description": "Use these phrases to start a conversation and tell people your name.",
+          "structure": "Subject + am/is/are + name/origin/job",
           "examples": [
             "I am Alex.",
-            "I am a student."
+            "I am from Hanoi."
           ],
           "other_structure": [
             {
@@ -61,30 +61,30 @@
           ]
         },
         {
-          "title": "Practice introductions",
+          "title": "Grammar Practice",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Which phrase is correct?",
+              "question": "Which sentence is correct?",
               "vn": "Câu nào sau đây là đúng?",
               "choices": [
-                "I am student.",
-                "I am a student.",
-                "I student.",
-                "Am I student."
+                "I is Alex.",
+                "I am Alex.",
+                "I are Alex.",
+                "I be Alex."
               ],
               "id": "mcq_2"
             },
             {
               "questionType": "short-answer",
-              "question": "How do you say hello to a new friend?",
-              "vn": "Bạn chào một người bạn mới như thế nào?",
+              "question": "How do you introduce yourself?",
+              "vn": "Bạn giới thiệu bản thân như thế nào?",
               "id": "short-answer_3"
             },
             {
               "questionType": "short-answer",
-              "question": "Complete this: I ___ twenty years old.",
-              "vn": "Hoàn thành câu: Tôi ___ hai mươi tuổi.",
+              "question": "What do you say when you meet someone new?",
+              "vn": "Bạn nói gì khi gặp một người mới?",
               "id": "short-answer_4"
             }
           ]
@@ -96,7 +96,7 @@
       "page": [
         {
           "title": "Interests and Hobbies",
-          "instruction": "Learn new verbs for things you like.",
+          "instruction": "Learn words for things you like to do.",
           "description": "These verbs help you talk about your free time.",
           "words": [
             {
@@ -108,81 +108,81 @@
             {
               "en": "play",
               "vi": "chơi",
-              "meaning_en": "to do a sport or game",
-              "meaning_vn": "tham gia một môn thể thao hoặc trò chơi"
+              "meaning_en": "to do a game or sport",
+              "meaning_vn": "tham gia một trò chơi hoặc môn thể thao"
             }
           ]
         },
         {
-          "title": "Vocabulary check",
+          "title": "Vocabulary Practice",
           "questions": [
             {
               "questionType": "mcq",
               "question": "What do you do with a book?",
               "vn": "Bạn làm gì với một cuốn sách?",
               "choices": [
-                "play",
-                "read",
-                "run",
-                "eat"
+                "I play it.",
+                "I read it.",
+                "I run it.",
+                "I swim it."
               ],
               "id": "mcq_3"
             },
             {
               "questionType": "short-answer",
-              "question": "What do you play?",
-              "vn": "Bạn chơi gì?",
+              "question": "What is your hobby?",
+              "vn": "Sở thích của bạn là gì?",
               "id": "short-answer_5"
             },
             {
               "questionType": "short-answer",
-              "question": "Is read a verb?",
-              "vn": "Read có phải là một động từ không?",
+              "question": "Do you like to play sports?",
+              "vn": "Bạn có thích chơi thể thao không?",
               "id": "short-answer_6"
             }
           ]
         },
         {
-          "title": "Talking about Hobbies",
-          "instruction": "Learn to talk about what you like to do.",
-          "description": "Use the word like to show your interests.",
-          "structure": "Subject + like + verb",
+          "title": "Talking about Interests",
+          "instruction": "Learn to talk about what you enjoy.",
+          "description": "Use the verb like to show your interests.",
+          "structure": "Subject + like + activity",
           "examples": [
             "I like to read.",
-            "I like to play."
+            "I like to play football."
           ],
           "other_structure": [
             {
-              "structure": "Subject + don't like + verb",
-              "examples": "I don't like to run."
+              "structure": "Subject + do not like + activity",
+              "examples": "I do not like to run."
             }
           ]
         },
         {
-          "title": "Grammar practice",
+          "title": "Grammar Practice",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Which sentence is correct?",
-              "vn": "Câu nào sau đây là đúng?",
+              "question": "Choose the correct form.",
+              "vn": "Chọn dạng đúng.",
               "choices": [
-                "I like read.",
-                "I like to read.",
                 "I likes to read.",
-                "I to like read."
+                "I like to read.",
+                "I liking to read.",
+                "I like read."
               ],
               "id": "mcq_4"
             },
             {
               "questionType": "short-answer",
-              "question": "What is your hobby?",
-              "vn": "Sở thích của bạn là gì?",
+              "question": "What do you like to do?",
+              "vn": "Bạn thích làm gì?",
               "id": "short-answer_7"
             },
             {
               "questionType": "short-answer",
-              "question": "Make a negative sentence with like.",
-              "vn": "Hãy đặt một câu phủ định với từ like.",
+              "question": "Write a sentence about what you do not like.",
+              "vn": "Viết một câu về điều bạn không thích.",
               "id": "short-answer_8"
             }
           ]
@@ -194,93 +194,93 @@
       "page": [
         {
           "title": "Describing People",
-          "instruction": "Learn adjectives to describe people.",
-          "description": "Use these words to tell people about yourself or friends.",
+          "instruction": "Learn adjectives to describe yourself.",
+          "description": "Use these words to tell people about your personality.",
           "words": [
             {
-              "en": "tall",
-              "vi": "cao",
-              "meaning_en": "having a lot of height",
-              "meaning_vn": "có chiều cao lớn"
+              "en": "happy",
+              "vi": "vui vẻ",
+              "meaning_en": "feeling good",
+              "meaning_vn": "cảm thấy tốt"
             },
             {
               "en": "kind",
               "vi": "tốt bụng",
-              "meaning_en": "nice to other people",
-              "meaning_vn": "tử tế với người khác"
+              "meaning_en": "nice to others",
+              "meaning_vn": "tốt với người khác"
             }
           ]
         },
         {
-          "title": "Vocabulary check",
+          "title": "Vocabulary Practice",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "What is a kind person?",
-              "vn": "Người tốt bụng là người như thế nào?",
+              "question": "If you are nice to others, you are...",
+              "vn": "Nếu bạn tốt với người khác, bạn là...",
               "choices": [
-                "Mean",
-                "Nice",
-                "Sad",
-                "Small"
+                "happy",
+                "kind",
+                "sad",
+                "bad"
               ],
               "id": "mcq_5"
             },
             {
               "questionType": "short-answer",
-              "question": "Are you tall?",
-              "vn": "Bạn có cao không?",
+              "question": "Are you a happy person?",
+              "vn": "Bạn có phải là người vui vẻ không?",
               "id": "short-answer_9"
             },
             {
               "questionType": "short-answer",
-              "question": "What is the opposite of tall?",
-              "vn": "Từ trái nghĩa với tall là gì?",
+              "question": "Name one kind person you know.",
+              "vn": "Kể tên một người tốt bụng mà bạn biết.",
               "id": "short-answer_10"
             }
           ]
         },
         {
-          "title": "Describing Yourself",
-          "instruction": "Learn to use adjectives with be.",
-          "description": "Use the verb be to connect you to your description.",
+          "title": "Describing Ourselves",
+          "instruction": "Learn to use adjectives with the verb to be.",
+          "description": "Use adjectives to describe your personality or feelings.",
           "structure": "Subject + am/is/are + adjective",
           "examples": [
-            "I am tall.",
+            "I am happy.",
             "I am kind."
           ],
           "other_structure": [
             {
               "structure": "Subject + am/is/are + not + adjective",
-              "examples": "I am not short."
+              "examples": "I am not sad."
             }
           ]
         },
         {
-          "title": "Grammar practice",
+          "title": "Grammar Practice",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Which sentence is correct?",
-              "vn": "Câu nào sau đây là đúng?",
+              "question": "Which is correct?",
+              "vn": "Câu nào đúng?",
               "choices": [
-                "I am kind.",
-                "I kind.",
-                "I am a kind.",
-                "I be kind."
+                "I am happy.",
+                "I happy.",
+                "I is happy.",
+                "I are happy."
               ],
               "id": "mcq_6"
             },
             {
               "questionType": "short-answer",
-              "question": "Describe yourself in one sentence.",
-              "vn": "Hãy mô tả bản thân bằng một câu.",
+              "question": "How are you today?",
+              "vn": "Hôm nay bạn thế nào?",
               "id": "short-answer_11"
             },
             {
               "questionType": "short-answer",
-              "question": "Complete: I ___ not tall.",
-              "vn": "Hoàn thành: I ___ not tall.",
+              "question": "Describe yourself in one word.",
+              "vn": "Mô tả bản thân bằng một từ.",
               "id": "short-answer_12"
             }
           ]
@@ -291,38 +291,38 @@
       "id": "lesson_4",
       "page": [
         {
-          "title": "Introduction",
-          "instruction": "Listen to the introduction.",
-          "passage": "Hello, my name is Nam. I am a student. I am kind and I like to play football.",
+          "title": "A Short Conversation",
+          "instruction": "Listen to the conversation.",
+          "passage": "Hello, I am Nam. [1 second pause] Hi Nam, I am Lan. [1 second pause] Nice to meet you, Lan. [1 second pause] Nice to meet you too.",
           "speed": 0.5,
-          "gender": "male",
+          "gender": "female",
           "id": "listening_1"
         },
         {
-          "title": "Listening check",
+          "title": "Listening Practice",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "What is his name?",
-              "vn": "Tên của anh ấy là gì?",
+              "question": "Who is the first person?",
+              "vn": "Người đầu tiên là ai?",
               "choices": [
-                "Alex",
                 "Nam",
-                "Hanoi",
-                "Football"
+                "Lan",
+                "Alex",
+                "Sarah"
               ],
               "id": "mcq_7"
             },
             {
               "questionType": "short-answer",
-              "question": "What does he like to do?",
-              "vn": "Anh ấy thích làm gì?",
+              "question": "What does Lan say to Nam?",
+              "vn": "Lan nói gì với Nam?",
               "id": "short-answer_13"
             },
             {
               "questionType": "paragraph",
-              "question": "Write a short paragraph about yourself.",
-              "vn": "Viết một đoạn văn ngắn về bản thân bạn.",
+              "question": "Write a short introduction about yourself.",
+              "vn": "Viết một đoạn giới thiệu ngắn về bản thân.",
               "id": "paragraph_1"
             }
           ]
@@ -331,20 +331,20 @@
           "title": "Name Card",
           "instruction": "Create a name card for yourself.",
           "presentation": {
-            "goal": "Present your card to the class.",
+            "goal": "Make a paper name card.",
             "tips": [
-              "Hello, my name is...",
-              "I am... years old.",
-              "I like..."
+              "My name is...",
+              "I like to...",
+              "I am..."
             ]
           },
-          "vn": "Tạo một tấm thẻ tên cho bản thân bạn.",
+          "vn": "Tạo một tấm thẻ tên cho bản thân.",
           "planning": {
-            "goal": "Prepare information for your card.",
+            "goal": "Prepare your personal information.",
             "steps": [
               "Write your name.",
-              "Write your age.",
-              "Write one hobby."
+              "Write your hobby.",
+              "Write one adjective about you."
             ]
           },
           "id": "project_1"

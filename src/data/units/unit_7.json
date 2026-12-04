@@ -8,10 +8,10 @@
       "page": [
         {
           "title": "My daily life",
-          "instruction": "Read the text about daily routines.",
+          "instruction": "Read about a typical day.",
           "author": "Original",
           "paragraphs": [
-            "I wake up at six every morning. I drink coffee and eat bread. Then I go to work by bus. I work from eight to five. In the evening, I cook dinner and watch TV. I go to bed at ten."
+            "I wake up at six o'clock every morning. I drink coffee and eat bread for breakfast. I go to work by bus. I work from eight to five. In the evening, I cook dinner and read a book. I go to bed at ten o'clock."
           ],
           "id": "reading_1"
         },
@@ -23,10 +23,10 @@
               "question": "What time does the person wake up?",
               "vn": "Người này thức dậy lúc mấy giờ?",
               "choices": [
-                "Six",
-                "Seven",
-                "Eight",
-                "Nine"
+                "At five",
+                "At six",
+                "At seven",
+                "At eight"
               ],
               "id": "mcq_1"
             },
@@ -41,16 +41,20 @@
         {
           "title": "Present Simple",
           "instruction": "Learn how to talk about habits.",
-          "description": "We use the present simple for habits and things that are always true.",
-          "structure": "Subject + verb (s/es for he/she/it)",
+          "description": "We use the present simple for habits and things that happen every day. We add s or es to the verb for he, she, and it.",
+          "structure": "Subject + verb + object",
           "examples": [
-            "I walk to school.",
-            "She drinks tea every day."
+            "I drink coffee every day.",
+            "She works in an office."
           ],
           "other_structure": [
             {
               "structure": "Subject + do/does not + verb",
-              "examples": "He does not like fish."
+              "examples": "He does not eat meat."
+            },
+            {
+              "structure": "Do/Does + subject + verb?",
+              "examples": "Do you like tea?"
             }
           ]
         },
@@ -62,10 +66,10 @@
               "question": "Which sentence is correct?",
               "vn": "Câu nào sau đây đúng?",
               "choices": [
-                "She eat apples.",
-                "She eats apples.",
-                "She eating apples.",
-                "She eat apple."
+                "She drink water.",
+                "She drinks water.",
+                "She drinking water.",
+                "She do drink water."
               ],
               "id": "mcq_2"
             },
@@ -87,7 +91,7 @@
           "instruction": "Read about what is happening now.",
           "author": "Original",
           "paragraphs": [
-            "It is twelve o'clock. I am sitting in the park. I am eating a sandwich. The birds are singing in the trees. The sun is shining brightly."
+            "It is break time at the office. I am sitting in the kitchen. I am drinking tea and eating a cookie. My friend is talking on the phone. We are resting now."
           ],
           "id": "reading_2"
         },
@@ -96,20 +100,20 @@
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Where is the person?",
-              "vn": "Người này đang ở đâu?",
+              "question": "What is the person doing now?",
+              "vn": "Người này đang làm gì?",
               "choices": [
-                "At home",
-                "In the park",
-                "At work",
-                "In a shop"
+                "Working",
+                "Sleeping",
+                "Drinking tea",
+                "Driving"
               ],
               "id": "mcq_3"
             },
             {
               "questionType": "short-answer",
-              "question": "What is the person eating?",
-              "vn": "Người này đang ăn gì?",
+              "question": "Is the friend working?",
+              "vn": "Người bạn có đang làm việc không?",
               "id": "short-answer_3"
             }
           ]
@@ -117,16 +121,20 @@
         {
           "title": "Present Continuous",
           "instruction": "Learn how to talk about actions now.",
-          "description": "We use the present continuous for actions happening at this moment.",
+          "description": "We use the present continuous for actions happening at this moment. We use am, is, or are plus the verb with ing.",
           "structure": "Subject + am/is/are + verb-ing",
           "examples": [
-            "I am reading now.",
+            "I am reading a book now.",
             "They are playing football."
           ],
           "other_structure": [
             {
               "structure": "Subject + am/is/are + not + verb-ing",
               "examples": "She is not sleeping."
+            },
+            {
+              "structure": "Am/Is/Are + subject + verb-ing?",
+              "examples": "Are you eating?"
             }
           ]
         },
@@ -135,20 +143,20 @@
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Choose the correct form.",
-              "vn": "Chọn dạng đúng.",
+              "question": "What are you doing?",
+              "vn": "Bạn đang làm gì?",
               "choices": [
-                "I am study.",
-                "I am studying.",
-                "I is studying.",
-                "I studying."
+                "I study English.",
+                "I am studying English.",
+                "I studied English.",
+                "I studies English."
               ],
               "id": "mcq_4"
             },
             {
               "questionType": "short-answer",
-              "question": "What are you doing now?",
-              "vn": "Bây giờ bạn đang làm gì?",
+              "question": "What is the teacher doing?",
+              "vn": "Giáo viên đang làm gì?",
               "id": "short-answer_4"
             }
           ]
@@ -160,10 +168,10 @@
       "page": [
         {
           "title": "My daily life",
-          "instruction": "Listen to the audio about daily routines.",
-          "passage": "I wake up at seven. I exercise for twenty minutes. Then I have breakfast. I go to the office by train. I work until five. I get home and relax.",
+          "instruction": "Listen to the description of a daily routine.",
+          "passage": "I wake up at seven. I exercise for thirty minutes. Then I have a shower. I eat breakfast with my family. I go to work at eight thirty.",
           "speed": 0.5,
-          "gender": "male",
+          "gender": "female",
           "id": "listening_1"
         },
         {
@@ -171,30 +179,30 @@
           "questions": [
             {
               "questionType": "mcq",
-              "question": "How does he go to the office?",
-              "vn": "Anh ấy đi đến văn phòng bằng cách nào?",
+              "question": "What does she do after she wakes up?",
+              "vn": "Cô ấy làm gì sau khi thức dậy?",
               "choices": [
-                "By bus",
-                "By car",
-                "By train",
-                "By bike"
+                "She eats.",
+                "She exercises.",
+                "She works.",
+                "She sleeps."
               ],
               "id": "mcq_5"
             },
             {
               "questionType": "short-answer",
-              "question": "What does he do after getting home?",
-              "vn": "Anh ấy làm gì sau khi về nhà?",
+              "question": "What time does she go to work?",
+              "vn": "Cô ấy đi làm lúc mấy giờ?",
               "id": "short-answer_5"
             }
           ]
         },
         {
           "title": "It is dinner time",
-          "instruction": "Listen to the audio about dinner time.",
-          "passage": "It is seven in the evening. My family is sitting at the table. We are eating soup. My mother is talking about her day. We are having a good time.",
+          "instruction": "Listen to the scene at dinner.",
+          "passage": "Mom: The food is ready. [1 second pause] Child: I am coming. [1 second pause] Mom: Are you washing your hands? [1 second pause] Child: Yes, I am washing them now.",
           "speed": 0.5,
-          "gender": "female",
+          "gender": "male",
           "id": "listening_2"
         },
         {
@@ -202,21 +210,21 @@
           "questions": [
             {
               "questionType": "mcq",
-              "question": "What are they eating?",
-              "vn": "Họ đang ăn gì?",
+              "question": "What is the child doing?",
+              "vn": "Đứa trẻ đang làm gì?",
               "choices": [
-                "Rice",
-                "Soup",
-                "Bread",
-                "Fruit"
+                "Eating",
+                "Washing hands",
+                "Cooking",
+                "Playing"
               ],
               "id": "mcq_6"
             },
             {
-              "questionType": "short-answer",
-              "question": "Who is talking about her day?",
-              "vn": "Ai đang kể về ngày của mình?",
-              "id": "short-answer_6"
+              "questionType": "paragraph",
+              "question": "Describe what you do at dinner time.",
+              "vn": "Hãy mô tả những gì bạn làm vào giờ ăn tối.",
+              "id": "paragraph_1"
             }
           ]
         }
@@ -226,64 +234,23 @@
       "id": "lesson_4",
       "page": [
         {
-          "title": "Review words",
-          "instruction": "Review words for daily life.",
-          "description": "Important words for routines and actions.",
-          "words": [
-            {
-              "en": "Routine",
-              "vi": "Thói quen",
-              "meaning_en": "Things you do every day",
-              "meaning_vn": "Những việc bạn làm hàng ngày"
-            },
-            {
-              "en": "Habit",
-              "vi": "Thói quen",
-              "meaning_en": "Something you do often",
-              "meaning_vn": "Việc bạn làm thường xuyên"
-            }
-          ]
-        },
-        {
-          "title": "Vocabulary check",
-          "questions": [
-            {
-              "questionType": "mcq",
-              "question": "What is a routine?",
-              "vn": "Thói quen là gì?",
-              "choices": [
-                "A big meal",
-                "Daily actions",
-                "A new car",
-                "A sad story"
-              ],
-              "id": "mcq_7"
-            },
-            {
-              "questionType": "short-answer",
-              "question": "Give an example of a habit.",
-              "vn": "Hãy đưa ra một ví dụ về thói quen.",
-              "id": "short-answer_7"
-            }
-          ]
-        },
-        {
           "title": "Writing a story",
           "instruction": "Write a short story about your day.",
           "presentation": {
-            "goal": "Write a story about a person",
+            "goal": "Write a short story about your day.",
             "tips": [
-              "Use present simple for habits",
-              "Use present continuous for now"
+              "Start with: Every day I...",
+              "Use: Right now I am...",
+              "Check your verbs."
             ]
           },
           "vn": "Viết một câu chuyện ngắn về một ngày của bạn.",
           "planning": {
-            "goal": "Prepare a story outline",
+            "goal": "Review descriptive language and grammar.",
             "steps": [
-              "Choose a character",
-              "List morning habits",
-              "List current actions"
+              "List your morning activities.",
+              "List what you are doing right now.",
+              "Use simple sentences."
             ]
           },
           "id": "project_1"

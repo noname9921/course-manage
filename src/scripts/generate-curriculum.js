@@ -97,7 +97,9 @@ const listening = z.object({
   type: z.literal("listening"),
   title: z.string(),
   instruction: z.string(),
-  passage: z.string().describe("Spoken-style script, short and simple, A1-A2"),
+  passage: z.string().describe(
+    "Short, spoken-style A1-A2 script. Prefer narration over dialogue. If a brief conversation is necessary, put each speaker turn on a separate line and insert a standalone pause marker between turns, such as [1 second pause]. Use markers from [0.5 second pause] to [3 second pause]. These markers control audio timing and must not be spoken.",
+  ),
   speed: z.number().min(0.3).max(0.6).describe("Playback speed, 1 = normal. Use 0.3-0.6 for A1-A2."),
   gender: z.enum(["male", "female"]),
 });
@@ -310,7 +312,7 @@ Rules:
 - Keep every English text at ${LEVEL} level. Listening passages must be short and spoken-style.
 - Fill every field, including the Vietnamese ones (vi, vn, meaning_vn).
 - Plain text only. No markdown.
-- Avoid conversations in listening parts.
+- Avoid conversations in listening parts unless the source calls for one. When a brief conversation is appropriate, put each speaker turn on a separate line and insert a standalone [1 second pause] marker between turns. Use only [N second pause] markers with N from 0.5 to 3; these are audio timing controls, not words to read aloud.
 
 UNIT: ${name}
 

@@ -54,25 +54,62 @@ function toChunks(text: string, maxLen = 250): string[] {
   return chunks;
 }
 
+type AudioSegment = { text: string } | { pauseSeconds: number };
+
+function toAudioSegments(text: string): AudioSegment[] {
+  const segments: AudioSegment[] = [];
+  const pausePattern = /\[(\d+(?:\.\d+)?)\s+second pause(?:\s+for [^\]]+)?\]/gi;
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = pausePattern.exec(text)) !== null) {
+    for (const chunk of toChunks(text.slice(lastIndex, match.index))) {
+      segments.push({ text: chunk });
+    }
+
+    const pauseSeconds = Number(match[1]);
+    if (pauseSeconds <= 0 || pauseSeconds > 60) {
+      throw new Error("Pause markers must be greater than 0 and no longer than 60 seconds.");
+    }
+    segments.push({ pauseSeconds });
+    lastIndex = pausePattern.lastIndex;
+  }
+
+  for (const chunk of toChunks(text.slice(lastIndex))) {
+    segments.push({ text: chunk });
+  }
+
+  return segments;
+}
+
 async function generateBlob(
   l: Listening,
   voice: string,
   onProgress?: (done: number, total: number) => void
 ): Promise<Blob> {
   const tts = await getTTS();
-  const chunks = toChunks(l.passage);
+  const segments = toAudioSegments(l.passage);
 
   const parts: Float32Array[] = [];
   let rate = 24000;
   let AudioClass: any;
+  let completedChunks = 0;
+  const totalChunks = segments.filter((segment) => "text" in segment).length;
 
-  for (let i = 0; i < chunks.length; i++) {
-    const a: any = await tts.generate(chunks[i], { voice: voice as any, speed: l.speed });
+  for (const segment of segments) {
+    if ("pauseSeconds" in segment) {
+      parts.push(new Float32Array(Math.round(segment.pauseSeconds * rate)));
+      continue;
+    }
+
+    const a: any = await tts.generate(segment.text, { voice: voice as any, speed: l.speed });
     parts.push(a.audio);
     rate = a.sampling_rate;
     AudioClass = a.constructor;
-    onProgress?.(i + 1, chunks.length);
+    onProgress?.(++completedChunks, totalChunks);
   }
+
+  if (!AudioClass) throw new Error("The listening passage contains no speech.");
 
   const all = new Float32Array(parts.reduce((n, p) => n + p.length, 0));
   let offset = 0;

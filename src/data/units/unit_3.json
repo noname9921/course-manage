@@ -8,11 +8,10 @@
       "page": [
         {
           "title": "How my friends look",
-          "instruction": "Read about my friends.",
+          "instruction": "Read the text about my friends.",
           "author": "Original",
           "paragraphs": [
-            "My friend Anna is tall and thin. She has long brown hair and blue eyes. She looks very happy today.",
-            "My friend Tom is short. He has short black hair. He looks a bit tired because he studied all night."
+            "My friend Anna is tall and has long hair. She looks very kind. My friend Tom is short and has curly hair. He looks very funny."
           ],
           "id": "reading_1"
         },
@@ -24,25 +23,25 @@
               "question": "What does Anna look like?",
               "vn": "Anna trông như thế nào?",
               "choices": [
-                "Tall and thin",
-                "Short and fat",
-                "Short and thin",
-                "Tall and fat"
+                "She is short",
+                "She is tall",
+                "She is funny",
+                "She is sad"
               ],
               "id": "mcq_1"
             },
             {
               "questionType": "short-answer",
-              "question": "Why is Tom tired?",
-              "vn": "Tại sao Tom mệt?",
+              "question": "Does Tom have straight hair?",
+              "vn": "Tom có tóc thẳng không?",
               "id": "short-answer_1"
             }
           ]
         },
         {
-          "title": "Adjectives for people",
+          "title": "Adjectives to describe people",
           "instruction": "Learn these words to describe people.",
-          "description": "These words help you describe how a person looks.",
+          "description": "Use these adjectives to talk about how people look.",
           "words": [
             {
               "en": "tall",
@@ -51,10 +50,10 @@
               "meaning_vn": "có chiều cao lớn"
             },
             {
-              "en": "thin",
-              "vi": "gầy",
-              "meaning_en": "not fat",
-              "meaning_vn": "không béo"
+              "en": "curly",
+              "vi": "xoăn",
+              "meaning_en": "having many curves",
+              "meaning_vn": "có nhiều đường cong"
             }
           ]
         },
@@ -63,13 +62,13 @@
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Which word describes someone who is not fat?",
-              "vn": "Từ nào mô tả một người không béo?",
+              "question": "Which word describes hair?",
+              "vn": "Từ nào dùng để mô tả tóc?",
               "choices": [
-                "Thin",
-                "Tall",
-                "Short",
-                "Long"
+                "tall",
+                "curly",
+                "happy",
+                "sad"
               ],
               "id": "mcq_2"
             }
@@ -79,26 +78,32 @@
           "title": "Describing people",
           "instruction": "Learn how to describe people.",
           "description": "Use the verb to be to describe how someone looks.",
-          "structure": "Subject + am/is/are + adjective",
+          "structure": "Subject + is/are + adjective",
           "examples": [
             "She is tall.",
-            "They are thin."
+            "They are kind."
           ],
           "other_structure": [
             {
-              "structure": "Subject + look/looks + adjective",
-              "examples": "He looks happy."
+              "structure": "Subject + is/are + not + adjective",
+              "examples": "He is not short."
             }
           ]
         },
         {
-          "title": "Grammar practice",
+          "title": "Practice grammar",
           "questions": [
             {
-              "questionType": "short-answer",
-              "question": "Make a sentence using 'is' and 'tall'.",
-              "vn": "Đặt một câu với 'is' và 'tall'.",
-              "id": "short-answer_2"
+              "questionType": "mcq",
+              "question": "Choose the correct sentence.",
+              "vn": "Chọn câu đúng.",
+              "choices": [
+                "She tall is.",
+                "She is tall.",
+                "She are tall.",
+                "She tall."
+              ],
+              "id": "mcq_3"
             }
           ]
         }
@@ -108,9 +113,9 @@
       "id": "lesson_2",
       "page": [
         {
-          "title": "Adjectives for feelings",
-          "instruction": "Learn words for feelings.",
-          "description": "These words describe how you feel inside.",
+          "title": "Adjectives to describe feelings",
+          "instruction": "Learn these words for feelings.",
+          "description": "Use these words to say how you feel.",
           "words": [
             {
               "en": "happy",
@@ -119,53 +124,53 @@
               "meaning_vn": "cảm thấy tốt"
             },
             {
-              "en": "tired",
-              "vi": "mệt mỏi",
-              "meaning_en": "needing rest",
-              "meaning_vn": "cần nghỉ ngơi"
+              "en": "sad",
+              "vi": "buồn",
+              "meaning_en": "not happy",
+              "meaning_vn": "không vui"
             }
           ]
         },
         {
-          "title": "Feelings practice",
+          "title": "Practice feelings",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "How do you feel when you need rest?",
-              "vn": "Bạn cảm thấy thế nào khi cần nghỉ ngơi?",
+              "question": "How do you feel when you win?",
+              "vn": "Bạn cảm thấy thế nào khi chiến thắng?",
               "choices": [
-                "Tired",
-                "Happy",
-                "Tall",
-                "Thin"
+                "sad",
+                "happy",
+                "tall",
+                "curly"
               ],
-              "id": "mcq_3"
+              "id": "mcq_4"
             }
           ]
         },
         {
           "title": "Describing feelings",
-          "instruction": "Learn to talk about feelings.",
-          "description": "Use the verb feel to talk about your emotions.",
+          "instruction": "Learn how to describe feelings.",
+          "description": "Use feel or feels to talk about emotions.",
           "structure": "Subject + feel/feels + adjective",
           "examples": [
             "I feel happy.",
-            "She feels tired."
+            "She feels sad."
           ],
           "other_structure": [
             {
-              "structure": "Subject + do/does not + feel + adjective",
-              "examples": "He does not feel happy."
+              "structure": "Subject + do/does + not + feel + adjective",
+              "examples": "I do not feel sad."
             }
           ]
         },
         {
-          "title": "Grammar practice",
+          "title": "Practice grammar",
           "questions": [
             {
               "questionType": "paragraph",
-              "question": "Write two sentences about how you feel today.",
-              "vn": "Viết hai câu về cảm giác của bạn hôm nay.",
+              "question": "Write a sentence about how you feel today.",
+              "vn": "Viết một câu về cảm giác của bạn hôm nay.",
               "id": "paragraph_1"
             }
           ]
@@ -177,8 +182,8 @@
       "page": [
         {
           "title": "Complimenting people",
-          "instruction": "Listen to the audio.",
-          "passage": "You look very happy today. Your dress is beautiful. I like your smile.",
+          "instruction": "Listen to the compliments.",
+          "passage": "You look great today. [1 second pause] Thank you, you are very kind.",
           "speed": 0.5,
           "gender": "female",
           "id": "listening_1"
@@ -188,65 +193,65 @@
           "questions": [
             {
               "questionType": "mcq",
-              "question": "What does the speaker like?",
-              "vn": "Người nói thích cái gì?",
+              "question": "What did the person say?",
+              "vn": "Người đó đã nói gì?",
               "choices": [
-                "Your smile",
-                "Your hair",
-                "Your eyes",
-                "Your shoes"
+                "You look sad.",
+                "You look great.",
+                "You are tall.",
+                "You are short."
               ],
-              "id": "mcq_4"
+              "id": "mcq_5"
             }
           ]
         },
         {
-          "title": "Revision",
+          "title": "Revision of adjectives",
           "instruction": "Review adjectives.",
           "description": "Review words for people and feelings.",
           "words": [
             {
-              "en": "beautiful",
-              "vi": "đẹp",
-              "meaning_en": "very nice to look at",
-              "meaning_vn": "rất đẹp khi nhìn vào"
+              "en": "kind",
+              "vi": "tốt bụng",
+              "meaning_en": "nice to others",
+              "meaning_vn": "tốt với người khác"
             }
           ]
         },
         {
-          "title": "Revision practice",
+          "title": "Vocabulary check",
           "questions": [
             {
               "questionType": "short-answer",
-              "question": "What is a synonym for beautiful?",
-              "vn": "Từ đồng nghĩa với beautiful là gì?",
-              "id": "short-answer_3"
+              "question": "What does kind mean?",
+              "vn": "Kind nghĩa là gì?",
+              "id": "short-answer_2"
             }
           ]
         },
         {
           "title": "Describing people or feelings",
-          "instruction": "Combine your knowledge.",
-          "description": "You can use both appearance and feelings in one sentence.",
-          "structure": "Subject + is + adjective + and + feels + adjective",
+          "instruction": "Review grammar.",
+          "description": "Use is or feels to describe.",
+          "structure": "Subject + is/feels + adjective",
           "examples": [
-            "She is tall and feels happy.",
-            "He is thin and feels tired."
+            "He is kind.",
+            "He feels kind."
           ],
           "other_structure": [
             {
-              "structure": "Subject + look + adjective + and + feel + adjective",
-              "examples": "They look great and feel good."
+              "structure": "Is/Does + subject + adjective?",
+              "examples": "Is he kind?"
             }
           ]
         },
         {
-          "title": "Final practice",
+          "title": "Grammar check",
           "questions": [
             {
               "questionType": "paragraph",
-              "question": "Describe a friend using appearance and feelings.",
-              "vn": "Mô tả một người bạn bằng ngoại hình và cảm xúc.",
+              "question": "Describe a friend using two adjectives.",
+              "vn": "Mô tả một người bạn dùng hai tính từ.",
               "id": "paragraph_2"
             }
           ]
@@ -257,37 +262,36 @@
       "id": "lesson_4",
       "page": [
         {
+          "title": "Writing task",
+          "questions": [
+            {
+              "questionType": "paragraph",
+              "question": "Write a short paragraph about your appearance and feelings.",
+              "vn": "Viết một đoạn văn ngắn về ngoại hình và cảm xúc của bạn.",
+              "id": "paragraph_3"
+            }
+          ]
+        },
+        {
           "title": "Making a role in a story",
           "instruction": "Create a character for a story.",
           "presentation": {
-            "goal": "Present your character to the class.",
+            "goal": "A character profile",
             "tips": [
               "My character is...",
-              "He/She looks...",
               "He/She feels..."
             ]
           },
           "vn": "Tạo một nhân vật cho câu chuyện.",
           "planning": {
-            "goal": "Prepare your character details.",
+            "goal": "making a role in a story",
             "steps": [
-              "Choose a name.",
-              "Pick an appearance.",
-              "Choose a feeling."
+              "Choose a name",
+              "Pick two adjectives",
+              "Write a sentence"
             ]
           },
           "id": "project_1"
-        },
-        {
-          "title": "Writing task",
-          "questions": [
-            {
-              "questionType": "paragraph",
-              "question": "Write a short paragraph about your character.",
-              "vn": "Viết một đoạn văn ngắn về nhân vật của bạn.",
-              "id": "paragraph_3"
-            }
-          ]
         }
       ]
     }

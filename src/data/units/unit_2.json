@@ -11,7 +11,7 @@
           "instruction": "Read the short text about Jordan.",
           "author": "Original",
           "paragraphs": [
-            "Jordan is my best friend. He is twenty years old. Jordan lives in London with his family. He likes football and music. I visit him every weekend."
+            "This is my friend Jordan. He is from Canada. Jordan is a student. He likes sports and he plays basketball every day. I like him because he is very kind."
           ],
           "id": "reading_1"
         },
@@ -20,26 +20,26 @@
           "questions": [
             {
               "questionType": "mcq",
-              "question": "How old is Jordan?",
-              "vn": "Jordan bao nhiêu tuổi?",
+              "question": "Where is Jordan from?",
+              "vn": "Jordan đến từ đâu?",
               "choices": [
-                "18",
-                "20",
-                "22",
-                "25"
+                "Canada",
+                "USA",
+                "England",
+                "France"
               ],
               "id": "mcq_1"
             },
             {
               "questionType": "short-answer",
-              "question": "Where does Jordan live?",
-              "vn": "Jordan sống ở đâu?",
+              "question": "What sport does Jordan play?",
+              "vn": "Jordan chơi môn thể thao nào?",
               "id": "short-answer_1"
             },
             {
               "questionType": "short-answer",
-              "question": "What does Jordan like?",
-              "vn": "Jordan thích gì?",
+              "question": "Why does the writer like Jordan?",
+              "vn": "Tại sao người viết thích Jordan?",
               "id": "short-answer_2"
             }
           ]
@@ -52,31 +52,25 @@
         {
           "title": "Subject and object pronouns",
           "instruction": "Learn how to use pronouns to replace names.",
-          "description": "We use subject pronouns like I, he, she to do an action. We use object pronouns like me, him, her to receive an action.",
+          "description": "Use subject pronouns like I, he, she, we, they before a verb. Use object pronouns like me, him, her, us, them after a verb.",
           "words": [
-            {
-              "en": "I",
-              "vi": "Tôi",
-              "meaning_en": "The person speaking",
-              "meaning_vn": "Người đang nói"
-            },
-            {
-              "en": "Me",
-              "vi": "Tôi",
-              "meaning_en": "The person receiving the action",
-              "meaning_vn": "Người nhận hành động"
-            },
             {
               "en": "He",
               "vi": "Anh ấy",
               "meaning_en": "A male person",
-              "meaning_vn": "Một người nam"
+              "meaning_vn": "Chỉ một người nam"
             },
             {
               "en": "Him",
-              "vi": "Anh ấy",
-              "meaning_en": "A male person receiving the action",
-              "meaning_vn": "Một người nam nhận hành động"
+              "vi": "Anh ấy (tân ngữ)",
+              "meaning_en": "The object form of he",
+              "meaning_vn": "Dạng tân ngữ của he"
+            },
+            {
+              "en": "They",
+              "vi": "Họ",
+              "meaning_en": "More than one person",
+              "meaning_vn": "Chỉ nhiều người"
             }
           ]
         },
@@ -85,21 +79,27 @@
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Choose the correct pronoun: I see ____ (Jordan).",
-              "vn": "Chọn đại từ đúng: I see ____ (Jordan).",
+              "question": "I see ___ at the park.",
+              "vn": "Tôi thấy anh ấy ở công viên.",
               "choices": [
                 "he",
                 "him",
                 "his",
-                "he is"
+                "they"
               ],
               "id": "mcq_2"
             },
             {
               "questionType": "short-answer",
-              "question": "Change the name to a pronoun: She likes Sarah.",
-              "vn": "Đổi tên thành đại từ: She likes Sarah.",
+              "question": "Write a sentence using the word they.",
+              "vn": "Viết một câu sử dụng từ they.",
               "id": "short-answer_3"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Replace the name in: I like Sarah. (Use her)",
+              "vn": "Thay thế tên trong câu: Tôi thích Sarah. (Sử dụng her)",
+              "id": "short-answer_4"
             }
           ]
         }
@@ -109,40 +109,38 @@
       "id": "lesson_3",
       "page": [
         {
-          "title": "Talking about people",
-          "instruction": "Learn to use pronouns to describe others.",
-          "description": "Use subject pronouns to start sentences about people and object pronouns to talk about who they interact with.",
-          "structure": "Subject + verb + object",
-          "examples": [
-            "She knows him.",
-            "They help us."
-          ],
-          "other_structure": [
-            {
-              "structure": "Subject + does not + verb + object",
-              "examples": "He does not know her."
-            }
-          ]
+          "title": "Introductions",
+          "instruction": "Listen to the conversation about introductions.",
+          "passage": "Hello, I am Sarah. [1 second pause] Hi Sarah, I am Tom. This is my friend Anna. [1 second pause] Nice to meet you both.",
+          "speed": 0.5,
+          "gender": "female",
+          "id": "listening_1"
         },
         {
-          "title": "Grammar check",
+          "title": "Listening check",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Complete the sentence: They like ____ (my sister).",
-              "vn": "Hoàn thành câu: They like ____ (my sister).",
+              "question": "Who is the friend?",
+              "vn": "Ai là bạn?",
               "choices": [
-                "she",
-                "her",
-                "hers",
-                "he"
+                "Sarah",
+                "Tom",
+                "Anna",
+                "None"
               ],
               "id": "mcq_3"
             },
             {
+              "questionType": "short-answer",
+              "question": "What does Tom say to Sarah?",
+              "vn": "Tom nói gì với Sarah?",
+              "id": "short-answer_5"
+            },
+            {
               "questionType": "paragraph",
-              "question": "Write two sentences about your family using pronouns.",
-              "vn": "Viết hai câu về gia đình bạn sử dụng đại từ.",
+              "question": "Write a short introduction about your family.",
+              "vn": "Viết một đoạn giới thiệu ngắn về gia đình bạn.",
               "id": "paragraph_1"
             }
           ]
@@ -153,41 +151,23 @@
       "id": "lesson_4",
       "page": [
         {
-          "title": "Introductions",
-          "instruction": "Listen to the introduction.",
-          "passage": "Hello. I am Anna. This is my brother. His name is Tom. We are happy to meet you.",
-          "speed": 0.5,
-          "gender": "female",
-          "id": "listening_1"
-        },
-        {
-          "title": "Listening practice",
-          "questions": [
-            {
-              "questionType": "short-answer",
-              "question": "What is the brother's name?",
-              "vn": "Tên của người anh trai là gì?",
-              "id": "short-answer_4"
-            }
-          ]
-        },
-        {
-          "title": "Family tree",
-          "instruction": "Make a chart to show your family members.",
+          "title": "Family tree project",
+          "instruction": "Create a family tree and present it to the class.",
           "presentation": {
-            "goal": "Present your family tree to the class.",
+            "goal": "Show your tree and talk about your family.",
             "tips": [
-              "This is my father.",
-              "He is my brother."
+              "This is my mother.",
+              "Her name is...",
+              "I love my family."
             ]
           },
-          "vn": "Tạo một sơ đồ để hiển thị các thành viên trong gia đình bạn.",
+          "vn": "Tạo cây gia đình và giới thiệu trước lớp.",
           "planning": {
-            "goal": "Draw your family members on paper.",
+            "goal": "Draw your family members on a tree.",
             "steps": [
-              "List your family names.",
-              "Draw lines to show relationships.",
-              "Write pronouns next to each name."
+              "List your family members",
+              "Draw a tree shape",
+              "Write names on the tree"
             ]
           },
           "id": "project_1"

@@ -8,39 +8,38 @@
       "page": [
         {
           "title": "The best of humans",
-          "instruction": "Read the short text about human traits.",
+          "instruction": "Read the text about human skills.",
           "author": "Original",
           "paragraphs": [
-            "Humans are very interesting. Some people are fast and some are slow. Some people are very happy and some are quiet.",
-            "We can run, jump, and sing. We like to do many things. We are good at learning new skills every day."
+            "Humans are amazing. We can run fast and we can swim well. Some people are very kind and help others every day. These are the best of humans."
           ],
           "id": "reading_1"
         },
         {
-          "title": "Check your understanding",
+          "title": "Practice reading",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "What are some humans like?",
-              "vn": "Một số người như thế nào?",
+              "question": "What can humans do?",
+              "vn": "Con người có thể làm gì?",
               "choices": [
-                "Fast and slow",
-                "Only fast",
-                "Only slow",
-                "Not interesting"
+                "Run fast and swim well",
+                "Fly in the sky",
+                "Live under water",
+                "Sleep all day"
               ],
               "id": "mcq_1"
             },
             {
               "questionType": "short-answer",
-              "question": "What can humans do?",
-              "vn": "Con người có thể làm gì?",
+              "question": "Are some people kind?",
+              "vn": "Có phải một số người rất tốt bụng không?",
               "id": "short-answer_1"
             },
             {
               "questionType": "paragraph",
-              "question": "Are you fast or slow? Write a sentence.",
-              "vn": "Bạn nhanh hay chậm? Hãy viết một câu.",
+              "question": "Write one sentence about what you can do.",
+              "vn": "Viết một câu về những gì bạn có thể làm.",
               "id": "paragraph_1"
             }
           ]
@@ -51,37 +50,43 @@
       "id": "lesson_2",
       "page": [
         {
-          "title": "Nouns and adjectives",
-          "instruction": "Learn these words to describe people and things.",
-          "description": "Adjectives describe nouns. We put adjectives before nouns.",
+          "title": "Nouns and Adjectives",
+          "instruction": "Learn these words to describe people.",
+          "description": "Nouns are things or people. Adjectives describe nouns.",
           "words": [
             {
-              "en": "fast",
-              "vi": "nhanh",
-              "meaning_en": "moving with high speed",
-              "meaning_vn": "di chuyển với tốc độ cao"
+              "en": "Fast",
+              "vi": "Nhanh",
+              "meaning_en": "Moving with high speed",
+              "meaning_vn": "Di chuyển với tốc độ cao"
             },
             {
-              "en": "happy",
-              "vi": "vui vẻ",
-              "meaning_en": "feeling pleasure",
-              "meaning_vn": "cảm thấy vui sướng"
+              "en": "Kind",
+              "vi": "Tốt bụng",
+              "meaning_en": "Helpful and friendly",
+              "meaning_vn": "Hay giúp đỡ và thân thiện"
+            },
+            {
+              "en": "Runner",
+              "vi": "Người chạy",
+              "meaning_en": "A person who runs",
+              "meaning_vn": "Người chạy bộ"
             }
           ]
         },
         {
           "title": "Adjectives before nouns",
-          "instruction": "Learn how to use adjectives with nouns.",
-          "description": "We put the adjective before the noun to describe it.",
+          "instruction": "Learn how to use adjectives.",
+          "description": "Put the adjective before the noun to describe it.",
           "structure": "Adjective + Noun",
           "examples": [
-            "A fast runner.",
-            "A happy person."
+            "A fast runner",
+            "A kind person"
           ],
           "other_structure": [
             {
-              "structure": "Subject + be + adjective",
-              "examples": "He is happy."
+              "structure": "Noun + is + Adjective",
+              "examples": "The runner is fast."
             }
           ]
         },
@@ -93,23 +98,23 @@
               "question": "Which is correct?",
               "vn": "Câu nào đúng?",
               "choices": [
-                "A happy person",
-                "Person happy",
-                "A person happy",
-                "Happy a person"
+                "A fast runner",
+                "A runner fast",
+                "Fast runner a",
+                "Runner fast a"
               ],
               "id": "mcq_2"
             },
             {
               "questionType": "short-answer",
-              "question": "What is an adjective for a car?",
-              "vn": "Tính từ nào dùng cho một chiếc xe?",
+              "question": "Is a kind person good?",
+              "vn": "Một người tốt bụng có phải là người tốt không?",
               "id": "short-answer_2"
             },
             {
               "questionType": "paragraph",
-              "question": "Describe your friend using an adjective.",
-              "vn": "Hãy mô tả bạn của bạn bằng một tính từ.",
+              "question": "Describe your friend using an adjective and a noun.",
+              "vn": "Mô tả bạn của bạn bằng một tính từ và một danh từ.",
               "id": "paragraph_2"
             }
           ]
@@ -121,72 +126,64 @@
       "page": [
         {
           "title": "Adverbs",
-          "instruction": "Learn how to use adverbs.",
-          "description": "Adverbs describe how we do an action.",
+          "instruction": "Learn how to describe actions.",
+          "description": "Adverbs tell us how we do things. They often end in -ly.",
           "words": [
             {
-              "en": "quickly",
-              "vi": "một cách nhanh chóng",
-              "meaning_en": "in a fast way",
-              "meaning_vn": "theo cách nhanh"
+              "en": "Quickly",
+              "vi": "Một cách nhanh chóng",
+              "meaning_en": "In a fast way",
+              "meaning_vn": "Theo cách nhanh"
             },
             {
-              "en": "slowly",
-              "vi": "một cách chậm rãi",
-              "meaning_en": "in a slow way",
-              "meaning_vn": "theo cách chậm"
+              "en": "Slowly",
+              "vi": "Một cách chậm rãi",
+              "meaning_en": "Not fast",
+              "meaning_vn": "Không nhanh"
             }
           ]
         },
         {
           "title": "Using adverbs",
-          "instruction": "Learn how to use adverbs with verbs.",
-          "description": "Adverbs tell us how an action happens.",
+          "instruction": "Use adverbs with verbs.",
+          "description": "Use an adverb after the verb to explain how you do an action.",
           "structure": "Verb + Adverb",
           "examples": [
-            "He runs quickly.",
-            "She walks slowly."
+            "He runs quickly",
+            "She walks slowly"
           ],
           "other_structure": [
             {
               "structure": "Subject + Verb + Adverb",
-              "examples": "They sing loudly."
+              "examples": "They speak clearly."
             }
           ]
         },
         {
-          "title": "The turtle and the hare",
-          "instruction": "Listen to the story.",
-          "passage": "The hare runs quickly. The turtle walks slowly. The hare is fast but the turtle is smart.",
-          "speed": 0.5,
-          "gender": "female",
-          "id": "listening_1"
-        },
-        {
-          "title": "Check your listening",
+          "title": "Practice adverbs",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "How does the hare run?",
-              "vn": "Con thỏ chạy như thế nào?",
+              "question": "How does he run?",
+              "vn": "Anh ấy chạy như thế nào?",
               "choices": [
                 "Quickly",
-                "Slowly",
-                "Happily",
-                "Quietly"
+                "Quick",
+                "Fastly",
+                "Slow"
               ],
               "id": "mcq_3"
             },
             {
               "questionType": "short-answer",
-              "question": "How does the turtle walk?",
-              "vn": "Con rùa đi như thế nào?",
+              "question": "Do adverbs describe verbs?",
+              "vn": "Trạng từ có mô tả động từ không?",
               "id": "short-answer_3"
             },
             {
               "questionType": "paragraph",
-              "question": "Write about how you walk.",
-              "vn": "Hãy viết về cách bạn đi bộ.",
+              "question": "Write a sentence about how you eat.",
+              "vn": "Viết một câu về cách bạn ăn.",
               "id": "paragraph_3"
             }
           ]
@@ -197,22 +194,60 @@
       "id": "lesson_4",
       "page": [
         {
-          "title": "Color code project",
-          "instruction": "Match adjectives to nouns and adverbs to verbs.",
+          "title": "The turtle and the hare",
+          "instruction": "Listen to the story.",
+          "passage": "The hare runs quickly. [1 second pause] The turtle walks slowly. [1 second pause] The hare is a fast runner. [1 second pause] The turtle is a kind friend.",
+          "speed": 0.5,
+          "gender": "female",
+          "id": "listening_1"
+        },
+        {
+          "title": "Practice listening",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Who runs quickly?",
+              "vn": "Ai chạy nhanh?",
+              "choices": [
+                "The hare",
+                "The turtle",
+                "The cat",
+                "The dog"
+              ],
+              "id": "mcq_4"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "How does the turtle walk?",
+              "vn": "Con rùa đi bộ như thế nào?",
+              "id": "short-answer_4"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "Who is a kind friend in the story?",
+              "vn": "Ai là người bạn tốt bụng trong câu chuyện?",
+              "id": "paragraph_4"
+            }
+          ]
+        },
+        {
+          "title": "Color code matching",
+          "instruction": "Match adjectives to nouns and adverbs to verbs using colors.",
           "presentation": {
-            "goal": "Create a color-coded chart",
+            "goal": "Create a color-coded chart of words.",
             "tips": [
-              "Use blue for adjectives",
-              "Use red for adverbs"
+              "Use blue for adjectives and nouns.",
+              "Use red for adverbs and verbs.",
+              "Show your chart to the class."
             ]
           },
           "vn": "Sử dụng mã màu để nối các cặp tính từ - danh từ, trạng từ - động từ.",
           "planning": {
-            "goal": "Review adjectives and adverbs",
+            "goal": "Review adjectives and adverbs to expand vocabulary.",
             "steps": [
-              "List five adjectives",
-              "List five adverbs",
-              "Find matching nouns and verbs"
+              "List five adjectives and five nouns.",
+              "List five adverbs and five verbs.",
+              "Choose a color for each pair."
             ]
           },
           "id": "project_1"
