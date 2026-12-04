@@ -19,11 +19,29 @@ worker.onmessage = (e) => {
   else if (type === "error") { pending.delete(id); p.reject(new Error(e.data.message)); }
 };
 
+function rejectPending(error: Error) {
+  for (const p of pending.values()) p.reject(error);
+  pending.clear();
+}
+
+worker.onerror = (event) => {
+  rejectPending(new Error(event.message || "The audio worker failed."));
+};
+
+worker.onmessageerror = () => {
+  rejectPending(new Error("The audio worker returned an unreadable response."));
+};
+
 function call(msg: object, onProgress?: Pending["onProgress"]) {
   return new Promise<Blob | undefined>((resolve, reject) => {
     const id = nextId++;
     pending.set(id, { resolve, reject, onProgress });
-    worker.postMessage({ id, ...msg });
+    try {
+      worker.postMessage({ id, ...msg });
+    } catch (error) {
+      pending.delete(id);
+      reject(error instanceof Error ? error : new Error(String(error)));
+    }
   });
 }
 
@@ -31,5 +49,6 @@ export const preload = () => call({ type: "preload" }).then(() => { });
 
 export async function getAudioUrl(listening: Listening, onProgress?: (d: number, t: number) => void) {
   const blob = await call({ type: "generate", listening }, onProgress);
-  return URL.createObjectURL(blob!);
+  if (!blob) throw new Error("Audio generation completed without audio data.");
+  return URL.createObjectURL(blob);
 }

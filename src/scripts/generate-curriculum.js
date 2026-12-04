@@ -32,7 +32,7 @@ import mammoth from "mammoth";
 
 /* ------------------------------ config ------------------------------ */
 
-const MODEL = process.env.GEMINI_MODEL ?? "gemini-3.5-flash-lite";
+const MODEL = process.env.GEMINI_MODEL ?? "gemini-3.1-flash-lite";
 const DATA_DIR = path.resolve("src/data");
 const UNITS_DIR = path.join(DATA_DIR, "units");
 const INDEX_FILE = path.join(DATA_DIR, "curriculum.json");
@@ -98,7 +98,7 @@ const listening = z.object({
   title: z.string(),
   instruction: z.string(),
   passage: z.string().describe("Spoken-style script, short and simple, A1-A2"),
-  speed: z.number().min(0.5).max(1).describe("Playback speed, 1 = normal. Use 0.7-0.9 for A1-A2."),
+  speed: z.number().min(0.3).max(0.6).describe("Playback speed, 1 = normal. Use 0.3-0.6 for A1-A2."),
   gender: z.enum(["male", "female"]),
 });
 
@@ -310,6 +310,7 @@ Rules:
 - Keep every English text at ${LEVEL} level. Listening passages must be short and spoken-style.
 - Fill every field, including the Vietnamese ones (vi, vn, meaning_vn).
 - Plain text only. No markdown.
+- Avoid conversations in listening parts.
 
 UNIT: ${name}
 

@@ -8,63 +8,39 @@
       "page": [
         {
           "title": "My yesterday",
-          "instruction": "Read the text about yesterday",
+          "instruction": "Read about someone's day yesterday.",
           "author": "Original",
           "paragraphs": [
-            "Yesterday was a busy day for me. I woke up early in the morning and ate breakfast at seven. Then I went to work by bus and stayed there until five in the evening. In the evening, I cooked dinner and watched a movie."
+            "Yesterday was a busy day. I woke up at seven o'clock. I had breakfast with my family. Then I went to work by bus. I finished work at five and came home to cook dinner."
           ],
           "id": "reading_1"
         },
         {
-          "title": "Reading Check",
+          "title": "Check your reading",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "What time did the writer eat breakfast?",
-              "vn": "Tac gia an sang luc may gio?",
+              "question": "What time did the person wake up?",
+              "vn": "Người đó thức dậy lúc mấy giờ?",
               "choices": [
-                "At six",
-                "At seven",
-                "At eight",
-                "At nine"
+                "Six",
+                "Seven",
+                "Eight",
+                "Nine"
               ],
               "id": "mcq_1"
             },
             {
               "questionType": "short-answer",
-              "question": "How did the writer go to work?",
-              "vn": "Tac gia di lam bang phuong tien gi?",
+              "question": "How did the person go to work?",
+              "vn": "Người đó đi làm bằng phương tiện gì?",
               "id": "short-answer_1"
-            }
-          ]
-        },
-        {
-          "title": "Verbs in the Past Tense",
-          "instruction": "Learn these past tense verbs",
-          "description": "Verbs change their form to talk about the past.",
-          "words": [
+            },
             {
-              "en": "went",
-              "vi": "da di",
-              "meaning_en": "To move from one place to another in the past",
-              "meaning_vn": "Di den mot noi nao do trong qua khu"
-            }
-          ]
-        },
-        {
-          "title": "Vocabulary Check",
-          "questions": [
-            {
-              "questionType": "mcq",
-              "question": "What is the past form of go?",
-              "vn": "Dang qua khu cua tu go la gi?",
-              "choices": [
-                "go",
-                "goes",
-                "went",
-                "going"
-              ],
-              "id": "mcq_2"
+              "questionType": "short-answer",
+              "question": "Did the person cook dinner?",
+              "vn": "Người đó có nấu bữa tối không?",
+              "id": "short-answer_2"
             }
           ]
         }
@@ -74,59 +50,101 @@
       "id": "lesson_2",
       "page": [
         {
-          "title": "Past Simple",
-          "instruction": "Learn how to make past simple sentences",
-          "description": "Use the past simple to talk about actions finished in the past.",
-          "structure": "Subject + past verb + object",
+          "title": "Past tense verbs",
+          "instruction": "Learn these common past tense verbs.",
+          "description": "These verbs show actions that happened in the past.",
+          "words": [
+            {
+              "en": "walked",
+              "vi": "đã đi bộ",
+              "meaning_en": "moved on foot in the past",
+              "meaning_vn": "di chuyển bằng chân trong quá khứ"
+            },
+            {
+              "en": "watched",
+              "vi": "đã xem",
+              "meaning_en": "looked at something for a time",
+              "meaning_vn": "nhìn vào cái gì đó trong một khoảng thời gian"
+            },
+            {
+              "en": "played",
+              "vi": "đã chơi",
+              "meaning_en": "did an activity for fun",
+              "meaning_vn": "thực hiện một hoạt động để giải trí"
+            }
+          ]
+        },
+        {
+          "title": "Check your vocabulary",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "Which word means to look at something?",
+              "vn": "Từ nào có nghĩa là nhìn vào cái gì đó?",
+              "choices": [
+                "walked",
+                "watched",
+                "played",
+                "went"
+              ],
+              "id": "mcq_2"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Write a sentence using played.",
+              "vn": "Viết một câu sử dụng từ played.",
+              "id": "short-answer_3"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "What is the past of walk?",
+              "vn": "Dạng quá khứ của walk là gì?",
+              "id": "short-answer_4"
+            }
+          ]
+        },
+        {
+          "title": "Past simple",
+          "instruction": "Learn how to use the past simple tense.",
+          "description": "We use the past simple for actions that finished in the past.",
+          "structure": "Subject + verb + ed",
           "examples": [
-            "I played football yesterday.",
-            "She visited her friend."
+            "I walked to school.",
+            "She played tennis."
           ],
           "other_structure": [
             {
               "structure": "Subject + did not + verb",
-              "examples": "I did not play football."
+              "examples": "I did not walk to school."
             }
           ]
         },
         {
-          "title": "Grammar Check",
+          "title": "Check your grammar",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Which sentence is in the past simple?",
-              "vn": "Cau nao o thi qua khu don?",
+              "question": "Which sentence is correct?",
+              "vn": "Câu nào đúng?",
               "choices": [
-                "I play football.",
-                "I played football.",
-                "I am playing football.",
-                "I will play football."
+                "I walk yesterday.",
+                "I walked yesterday.",
+                "I walking yesterday.",
+                "I to walk yesterday."
               ],
               "id": "mcq_3"
-            }
-          ]
-        },
-        {
-          "title": "Past Words",
-          "instruction": "Learn words for past time and ability",
-          "description": "These words help you talk about past times and abilities.",
-          "words": [
-            {
-              "en": "could",
-              "vi": "da co the",
-              "meaning_en": "Past of can, showing ability in the past",
-              "meaning_vn": "Chi kha nang trong qua khu"
-            }
-          ]
-        },
-        {
-          "title": "Vocabulary Check",
-          "questions": [
+            },
             {
               "questionType": "short-answer",
-              "question": "What is the past form of can?",
-              "vn": "Dang qua khu cua can la gi?",
-              "id": "short-answer_2"
+              "question": "Make this negative: I played football.",
+              "vn": "Chuyển câu này sang phủ định: I played football.",
+              "id": "short-answer_5"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "What is the past simple of watch?",
+              "vn": "Dạng quá khứ đơn của watch là gì?",
+              "id": "short-answer_6"
             }
           ]
         }
@@ -136,60 +154,93 @@
       "id": "lesson_3",
       "page": [
         {
+          "title": "Time and abilities",
+          "instruction": "Learn words for time and past abilities.",
+          "description": "Use these words to talk about when things happened and what you could do.",
+          "words": [
+            {
+              "en": "could",
+              "vi": "đã có thể",
+              "meaning_en": "past ability to do something",
+              "meaning_vn": "khả năng làm việc gì đó trong quá khứ"
+            },
+            {
+              "en": "yesterday",
+              "vi": "hôm qua",
+              "meaning_en": "the day before today",
+              "meaning_vn": "ngày trước ngày hôm nay"
+            },
+            {
+              "en": "last week",
+              "vi": "tuần trước",
+              "meaning_en": "the week before this one",
+              "meaning_vn": "tuần trước tuần này"
+            }
+          ]
+        },
+        {
+          "title": "Check your vocabulary",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What does could mean?",
+              "vn": "Could có nghĩa là gì?",
+              "choices": [
+                "future ability",
+                "past ability",
+                "present ability",
+                "no ability"
+              ],
+              "id": "mcq_4"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "When is yesterday?",
+              "vn": "Yesterday là khi nào?",
+              "id": "short-answer_7"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Use last week in a sentence.",
+              "vn": "Sử dụng last week trong một câu.",
+              "id": "short-answer_8"
+            }
+          ]
+        },
+        {
           "title": "My yesterday",
-          "instruction": "Listen to the audio about yesterday",
-          "passage": "Yesterday I stayed at home. I cleaned my room and read a book in the afternoon.",
-          "speed": 0.8,
+          "instruction": "Listen to the description of a day.",
+          "passage": "Yesterday was a good day. I could swim in the morning. I liked the water. In the afternoon, I read a book. It was very interesting.",
+          "speed": 0.5,
           "gender": "female",
           "id": "listening_1"
         },
         {
-          "title": "Listening Check",
+          "title": "Check your listening",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Where did the speaker stay yesterday?",
-              "vn": "Nguoi noi da o dau hom qua?",
+              "question": "What could the person do?",
+              "vn": "Người đó đã có thể làm gì?",
               "choices": [
-                "At home",
-                "At work",
-                "At school",
-                "At the park"
-              ],
-              "id": "mcq_4"
-            }
-          ]
-        },
-        {
-          "title": "Describing Things in the Past",
-          "instruction": "Learn to describe past states",
-          "description": "Use was and were to describe things in the past.",
-          "structure": "Subject + was/were + adjective",
-          "examples": [
-            "The weather was nice.",
-            "They were happy."
-          ],
-          "other_structure": [
-            {
-              "structure": "Subject + was/were not + adjective",
-              "examples": "The weather was not cold."
-            }
-          ]
-        },
-        {
-          "title": "Grammar Check",
-          "questions": [
-            {
-              "questionType": "mcq",
-              "question": "Choose the correct past form for he.",
-              "vn": "Chon dang qua khu dung cho he.",
-              "choices": [
-                "was",
-                "were",
-                "is",
-                "are"
+                "run",
+                "swim",
+                "play",
+                "cook"
               ],
               "id": "mcq_5"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "What did the person do in the afternoon?",
+              "vn": "Người đó đã làm gì vào buổi chiều?",
+              "id": "short-answer_9"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Did the person like the water?",
+              "vn": "Người đó có thích nước không?",
+              "id": "short-answer_10"
             }
           ]
         }
@@ -199,21 +250,23 @@
       "id": "lesson_4",
       "page": [
         {
-          "title": "Describe Your Past",
-          "instruction": "Prepare and write about your past experiences",
+          "title": "Describing your past",
+          "instruction": "Write about what you did yesterday.",
           "presentation": {
             "goal": "Describing your past",
             "tips": [
-              "Use past tense verbs.",
-              "Yesterday I went..."
+              "Yesterday I...",
+              "I could...",
+              "I liked..."
             ]
           },
-          "vn": "Mieu ta qua khu cua ban",
+          "vn": "Viết về những gì bạn đã làm ngày hôm qua.",
           "planning": {
             "goal": "Review past language",
             "steps": [
-              "Think about last week.",
-              "Write down three things you did."
+              "List three things you did.",
+              "Write sentences for each.",
+              "Check your past tense verbs."
             ]
           },
           "id": "project_1"

@@ -7,112 +7,40 @@
       "id": "lesson_1",
       "page": [
         {
-          "title": "Reading My Friend Jordan",
-          "instruction": "Read the short story about Jordan",
+          "title": "My friend Jordan",
+          "instruction": "Read the short text about Jordan.",
           "author": "Original",
           "paragraphs": [
-            "This is my friend Jordan. He lives in a small house with his family. Jordan has one brother and one sister. His brother is tall, and his sister is short. They like to play football together after school. I like Jordan because he is very nice."
+            "Jordan is my best friend. He is twenty years old. Jordan lives in London with his family. He likes football and music. I visit him every weekend."
           ],
           "id": "reading_1"
         },
         {
-          "title": "Reading Practice",
+          "title": "Check your understanding",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Who is the friend in the story?",
-              "vn": "Ai là người bạn trong câu chuyện?",
+              "question": "How old is Jordan?",
+              "vn": "Jordan bao nhiêu tuổi?",
               "choices": [
-                "Jordan",
-                "Tom",
-                "Alex",
-                "David"
+                "18",
+                "20",
+                "22",
+                "25"
               ],
               "id": "mcq_1"
             },
             {
               "questionType": "short-answer",
-              "question": "How many brothers does Jordan have?",
-              "vn": "Jordan có bao nhiêu người anh em trai?",
+              "question": "Where does Jordan live?",
+              "vn": "Jordan sống ở đâu?",
               "id": "short-answer_1"
             },
             {
-              "questionType": "mcq",
-              "question": "What do Jordan and his siblings like to play?",
-              "vn": "Jordan và các anh chị em thích chơi môn gì?",
-              "choices": [
-                "Football",
-                "Tennis",
-                "Basketball",
-                "Baseball"
-              ],
-              "id": "mcq_2"
-            }
-          ]
-        },
-        {
-          "title": "Pronouns",
-          "instruction": "Learn about subject and object pronouns",
-          "description": "Pronouns are words we use instead of nouns. Subject pronouns do the action, and object pronouns receive the action.",
-          "words": [
-            {
-              "en": "he",
-              "vi": "anh ấy",
-              "meaning_en": "used to talk about a man or boy",
-              "meaning_vn": "dùng để chỉ một người đàn ông hoặc con trai"
-            },
-            {
-              "en": "him",
-              "vi": "cậu ấy",
-              "meaning_en": "object form of he",
-              "meaning_vn": "dạng tân ngữ của he"
-            },
-            {
-              "en": "she",
-              "vi": "cô ấy",
-              "meaning_en": "used to talk about a woman or girl",
-              "meaning_vn": "dùng để chỉ một người phụ nữ hoặc con gái"
-            },
-            {
-              "en": "them",
-              "vi": "họ",
-              "meaning_en": "object form of they",
-              "meaning_vn": "dạng tân ngữ của they"
-            }
-          ]
-        },
-        {
-          "title": "Vocabulary Practice",
-          "questions": [
-            {
-              "questionType": "mcq",
-              "question": "What is the subject pronoun for a man?",
-              "vn": "Đại từ nhân xưng chủ ngữ cho nam giới là gì?",
-              "choices": [
-                "He",
-                "She",
-                "It",
-                "They"
-              ],
-              "id": "mcq_3"
-            },
-            {
               "questionType": "short-answer",
-              "question": "What is the object form of he?",
-              "vn": "Dạng tân ngữ của he là gì?",
+              "question": "What does Jordan like?",
+              "vn": "Jordan thích gì?",
               "id": "short-answer_2"
-            },
-            {
-              "questionType": "mcq",
-              "question": "Which pronoun is the object form of they?",
-              "vn": "Đại từ nào là dạng tân ngữ của they?",
-              "choices": [
-                "Them",
-                "They",
-                "Their",
-                "Theirs"
-              ],
-              "id": "mcq_4"
             }
           ]
         }
@@ -122,91 +50,56 @@
       "id": "lesson_2",
       "page": [
         {
-          "title": "Using Pronouns",
-          "instruction": "Learn how to use pronouns to talk about other people",
-          "description": "Use subject pronouns before verbs and object pronouns after verbs or prepositions.",
-          "structure": "Subject pronoun + verb + object pronoun",
-          "examples": [
-            "I know him very well.",
-            "She likes them a lot."
-          ],
-          "other_structure": [
+          "title": "Subject and object pronouns",
+          "instruction": "Learn how to use pronouns to replace names.",
+          "description": "We use subject pronouns like I, he, she to do an action. We use object pronouns like me, him, her to receive an action.",
+          "words": [
             {
-              "structure": "Negative: Subject + do/does + not + verb + object pronoun",
-              "examples": "I do not know him."
+              "en": "I",
+              "vi": "Tôi",
+              "meaning_en": "The person speaking",
+              "meaning_vn": "Người đang nói"
+            },
+            {
+              "en": "Me",
+              "vi": "Tôi",
+              "meaning_en": "The person receiving the action",
+              "meaning_vn": "Người nhận hành động"
+            },
+            {
+              "en": "He",
+              "vi": "Anh ấy",
+              "meaning_en": "A male person",
+              "meaning_vn": "Một người nam"
+            },
+            {
+              "en": "Him",
+              "vi": "Anh ấy",
+              "meaning_en": "A male person receiving the action",
+              "meaning_vn": "Một người nam nhận hành động"
             }
           ]
         },
         {
-          "title": "Grammar Practice",
+          "title": "Practice pronouns",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Choose the correct sentence.",
-              "vn": "Chọn câu đúng.",
+              "question": "Choose the correct pronoun: I see ____ (Jordan).",
+              "vn": "Chọn đại từ đúng: I see ____ (Jordan).",
               "choices": [
-                "I know him very well.",
-                "I know he very well.",
-                "Me know him very well.",
-                "Him know I very well."
+                "he",
+                "him",
+                "his",
+                "he is"
               ],
-              "id": "mcq_5"
+              "id": "mcq_2"
             },
             {
               "questionType": "short-answer",
-              "question": "Complete: She likes...",
-              "vn": "Hoàn thành: She likes...",
+              "question": "Change the name to a pronoun: She likes Sarah.",
+              "vn": "Đổi tên thành đại từ: She likes Sarah.",
               "id": "short-answer_3"
-            },
-            {
-              "questionType": "mcq",
-              "question": "Which sentence uses a negative structure correctly?",
-              "vn": "Câu nào sử dụng cấu trúc phủ định đúng?",
-              "choices": [
-                "I do not know him.",
-                "I does not know him.",
-                "I not know him.",
-                "Do not I know him."
-              ],
-              "id": "mcq_6"
-            }
-          ]
-        },
-        {
-          "title": "Writing About Family",
-          "instruction": "Read this short paragraph about a family",
-          "author": "Original",
-          "paragraphs": [
-            "My family is small. There are four people in my family: my father, my mother, my sister, and me. We live in a nice apartment. My father works in an office, and my mother is a teacher. I love my family very much."
-          ],
-          "id": "reading_2"
-        },
-        {
-          "title": "Writing Practice",
-          "questions": [
-            {
-              "questionType": "paragraph",
-              "question": "Write a short paragraph about your own family.",
-              "vn": "Viết một đoạn văn ngắn về gia đình của bạn.",
-              "id": "paragraph_1"
-            },
-            {
-              "questionType": "short-answer",
-              "question": "How many people are in the family in the story?",
-              "vn": "Có bao nhiêu người trong gia đình trong câu chuyện?",
-              "id": "short-answer_4"
-            },
-            {
-              "questionType": "mcq",
-              "question": "What is the mother's job in the story?",
-              "vn": "Công việc của người mẹ trong câu chuyện là gì?",
-              "choices": [
-                "Teacher",
-                "Doctor",
-                "Nurse",
-                "Driver"
-              ],
-              "id": "mcq_7"
             }
           ]
         }
@@ -216,96 +109,41 @@
       "id": "lesson_3",
       "page": [
         {
-          "title": "Introducing Friends",
-          "instruction": "Listen to the conversation",
-          "passage": "Hello! Let me introduce my friend. This is Anna. She is from England. And this is my brother, Tom. We are happy to meet you.",
-          "speed": 0.8,
-          "gender": "female",
-          "id": "listening_1"
-        },
-        {
-          "title": "Listening Comprehension",
-          "questions": [
-            {
-              "questionType": "mcq",
-              "question": "Who is introduced in the conversation?",
-              "vn": "Ai được giới thiệu trong đoạn hội thoại?",
-              "choices": [
-                "Anna and Tom",
-                "John and Mary",
-                "David and Sarah",
-                "Peter and Linda"
-              ],
-              "id": "mcq_8"
-            },
-            {
-              "questionType": "short-answer",
-              "question": "Where is Anna from?",
-              "vn": "Anna đến từ đâu?",
-              "id": "short-answer_5"
-            },
-            {
-              "questionType": "mcq",
-              "question": "What is Tom's relationship to the speaker?",
-              "vn": "Tom có quan hệ thế nào với người nói?",
-              "choices": [
-                "Brother",
-                "Father",
-                "Friend",
-                "Teacher"
-              ],
-              "id": "mcq_9"
-            }
-          ]
-        },
-        {
-          "title": "Pronouns Revision",
-          "instruction": "Review using pronouns to talk about other people",
-          "description": "Remember to use the right pronoun for every person when speaking and writing.",
-          "structure": "Pronoun + be/verb + complement",
+          "title": "Talking about people",
+          "instruction": "Learn to use pronouns to describe others.",
+          "description": "Use subject pronouns to start sentences about people and object pronouns to talk about who they interact with.",
+          "structure": "Subject + verb + object",
           "examples": [
-            "He is my best friend.",
-            "They are my family members."
+            "She knows him.",
+            "They help us."
           ],
           "other_structure": [
             {
-              "structure": "Question: Are they your friends?",
-              "examples": "Yes, they are."
+              "structure": "Subject + does not + verb + object",
+              "examples": "He does not know her."
             }
           ]
         },
         {
-          "title": "Grammar Revision Practice",
+          "title": "Grammar check",
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Choose the correct pronoun: ... is my best friend.",
-              "vn": "Chọn đại từ đúng: ... là bạn thân của tôi.",
+              "question": "Complete the sentence: They like ____ (my sister).",
+              "vn": "Hoàn thành câu: They like ____ (my sister).",
               "choices": [
-                "He",
-                "Him",
-                "His",
-                "Them"
+                "she",
+                "her",
+                "hers",
+                "he"
               ],
-              "id": "mcq_10"
+              "id": "mcq_3"
             },
             {
-              "questionType": "short-answer",
-              "question": "Complete the question: Are ... your friends?",
-              "vn": "Hoàn thành câu hỏi: Are ... your friends?",
-              "id": "short-answer_6"
-            },
-            {
-              "questionType": "mcq",
-              "question": "Which word is a plural subject pronoun?",
-              "vn": "Từ nào là đại từ chủ ngữ số nhiều?",
-              "choices": [
-                "They",
-                "He",
-                "She",
-                "It"
-              ],
-              "id": "mcq_11"
+              "questionType": "paragraph",
+              "question": "Write two sentences about your family using pronouns.",
+              "vn": "Viết hai câu về gia đình bạn sử dụng đại từ.",
+              "id": "paragraph_1"
             }
           ]
         }
@@ -315,104 +153,41 @@
       "id": "lesson_4",
       "page": [
         {
-          "title": "Writing About Yourself",
-          "instruction": "Read about someone introducing themselves and their friends",
-          "author": "Original",
-          "paragraphs": [
-            "Hello. My name is Linh. I have many good friends at school. My best friend is Mai. She likes reading books. I also have a big family. We spend time together every weekend."
-          ],
-          "id": "reading_3"
+          "title": "Introductions",
+          "instruction": "Listen to the introduction.",
+          "passage": "Hello. I am Anna. This is my brother. His name is Tom. We are happy to meet you.",
+          "speed": 0.5,
+          "gender": "female",
+          "id": "listening_1"
         },
         {
-          "title": "Reading and Writing Practice",
+          "title": "Listening practice",
           "questions": [
             {
-              "questionType": "paragraph",
-              "question": "Write a short paragraph about yourself and your friends.",
-              "vn": "Viết một đoạn văn ngắn về bản thân bạn và những người bạn của bạn.",
-              "id": "paragraph_2"
-            },
-            {
-              "questionType": "mcq",
-              "question": "What is the name of the person in the story?",
-              "vn": "Tên của nhân vật trong câu chuyện là gì?",
-              "choices": [
-                "Linh",
-                "Mai",
-                "Anna",
-                "Lan"
-              ],
-              "id": "mcq_12"
-            },
-            {
               "questionType": "short-answer",
-              "question": "What does Mai like to do?",
-              "vn": "Mai thích làm gì?",
-              "id": "short-answer_7"
+              "question": "What is the brother's name?",
+              "vn": "Tên của người anh trai là gì?",
+              "id": "short-answer_4"
             }
           ]
         },
         {
-          "title": "Conversation",
-          "instruction": "Listen to the conversation introducing friends",
-          "passage": "Hi everyone. This is my friend Peter. He is from America. We go to school together every day.",
-          "speed": 0.8,
-          "gender": "male",
-          "id": "listening_2"
-        },
-        {
-          "title": "Listening Practice",
-          "questions": [
-            {
-              "questionType": "short-answer",
-              "question": "Where is Peter from according to the listening?",
-              "vn": "Peter đến từ đâu theo đoạn nghe?",
-              "id": "short-answer_8"
-            },
-            {
-              "questionType": "mcq",
-              "question": "How often do they go to school together?",
-              "vn": "Họ đi học cùng nhau bao lâu một lần?",
-              "choices": [
-                "Every day",
-                "On weekends",
-                "Sometimes",
-                "Never"
-              ],
-              "id": "mcq_13"
-            },
-            {
-              "questionType": "mcq",
-              "question": "Who is Peter?",
-              "vn": "Peter là ai?",
-              "choices": [
-                "A friend",
-                "A brother",
-                "A teacher",
-                "A father"
-              ],
-              "id": "mcq_14"
-            }
-          ]
-        },
-        {
-          "title": "Family Tree",
-          "instruction": "Create and present your family tree",
+          "title": "Family tree",
+          "instruction": "Make a chart to show your family members.",
           "presentation": {
-            "goal": "Show your family tree and introduce your family members to the class",
+            "goal": "Present your family tree to the class.",
             "tips": [
-              "This is my mother.",
-              "His name is...",
-              "They are my family."
+              "This is my father.",
+              "He is my brother."
             ]
           },
-          "vn": "Tạo và thuyết trình cây gia đình của bạn",
+          "vn": "Tạo một sơ đồ để hiển thị các thành viên trong gia đình bạn.",
           "planning": {
-            "goal": "Draw your family members and write their names",
+            "goal": "Draw your family members on paper.",
             "steps": [
-              "Draw a big tree on a paper",
-              "Write the names of your family members",
-              "Practice saying who each person is"
+              "List your family names.",
+              "Draw lines to show relationships.",
+              "Write pronouns next to each name."
             ]
           },
           "id": "project_1"

@@ -11,10 +11,21 @@ function processTime(s: number): string {
   return `${minutes}:${seconds}`
 }
 
+type AudioGeneration =
+  | { key: string, status: "loading", progress?: { done: number, total: number } }
+  | { key: string, status: "ready", url: string }
+  | { key: string, status: "error", message: string }
+
 export function Listening(props: ListeningProps) {
   const { listening } = props
-  const [url, setUrl] = useState<string>()
-  const [loading, setLoading] = useState(true)
+  const [generation, setGeneration] = useState<AudioGeneration>()
+  const [retryCount, setRetryCount] = useState(0)
+  const requestKey = `${listening.id}|${listening.gender}|${listening.speed}|${listening.passage}|${retryCount}`
+  const activeGeneration = generation?.key === requestKey ? generation : undefined
+  const url = activeGeneration?.status === "ready" ? activeGeneration.url : undefined
+  const loading = activeGeneration === undefined || activeGeneration.status === "loading"
+  const error = activeGeneration?.status === "error" ? activeGeneration.message : undefined
+  const progress = activeGeneration?.status === "loading" ? activeGeneration.progress : undefined
   const [volume, setVol] = useState<number>(1)
   const { playing, time, duration, play, pause, seek, setVolume, ref } = useAudio(url, false)
   const [showTranscript, setShowTranscript] = useState<boolean>(false)
@@ -35,15 +46,29 @@ export function Listening(props: ListeningProps) {
 
   useEffect(() => {
     let cancelled = false
-    getAudioUrl(listening)
-      .then((u) => {
-        if (cancelled) URL.revokeObjectURL(u)
-        else setUrl(u)
+    getAudioUrl(listening, (done, total) => {
+      if (!cancelled) setGeneration({ key: requestKey, status: "loading", progress: { done, total } })
+    })
+      .then((audioUrl) => {
+        if (!cancelled) setGeneration({ key: requestKey, status: "ready", url: audioUrl })
+        else URL.revokeObjectURL(audioUrl)
       })
-      .catch(console.error)
-      .finally(() => { if (!cancelled) setLoading(false) })
+      .catch((cause: unknown) => {
+        if (!cancelled) {
+          setGeneration({
+            key: requestKey,
+            status: "error",
+            message: cause instanceof Error ? cause.message : String(cause),
+          })
+        }
+      })
     return () => { cancelled = true }
-  }, [listening])
+  }, [listening, requestKey])
+
+  useEffect(() => {
+    if (!url) return
+    return () => URL.revokeObjectURL(url)
+  }, [url])
 
   useEffect(() => {
     if (!playing) return
@@ -71,9 +96,28 @@ export function Listening(props: ListeningProps) {
             <ProgressBar fillRef={fillRef} onSeek={(f) => { if (duration > 0) seek(f * duration) }}></ProgressBar>
             <div className="w-8 text-base">{processTime(duration)}</div>
           </div>
+          {loading && (
+            <p role="status" className="my-2 text-sm text-sky-800">
+              {progress
+                ? `Generating audio (${progress.done}/${progress.total})...`
+                : "Preparing audio. The first generation may take a while."}
+            </p>
+          )}
+          {error && (
+            <div role="alert" className="my-2 flex items-center gap-3 text-sm text-red-700">
+              <span>Could not generate audio: {error}</span>
+              <button
+                type="button"
+                className="underline"
+                onClick={() => setRetryCount((count) => count + 1)}
+              >
+                Retry
+              </button>
+            </div>
+          )}
           <div className="grid grid-cols-3 w-full">
             {
-              !loading && <button onClick={onClickPlay} disabled={!url} className="bg-white transition-all duration-200 rounded-full flex items-center justify-center justify-self-center col-start-2
+              !loading && !error && <button onClick={onClickPlay} disabled={!url} className="bg-white transition-all duration-200 rounded-full flex items-center justify-center justify-self-center col-start-2
               border-2 border-sky-300 aspect-square w-fit p-2.5">
                 {playing ? <Pause size={20} strokeWidth={1} className="fill-sky-200 stroke-sky-500" /> : <Play size={20} strokeWidth={1} className="fill-sky-200 stroke-sky-500" />}
               </button>

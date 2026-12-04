@@ -8,11 +8,11 @@
       "page": [
         {
           "title": "Supermarket goods",
-          "instruction": "Read the text about food in the supermarket.",
+          "instruction": "Read about common items found in a supermarket.",
           "author": "Original",
           "paragraphs": [
-            "Welcome to the supermarket. You can find many food and drink items here.",
-            "Fresh fruits and vegetables are near the front door. Milk and cheese are in the cold section."
+            "A supermarket has many aisles. You can find fresh fruit like apples and bananas. There is also a dairy section with milk, cheese, and yogurt. You can buy bread in the bakery aisle.",
+            "In the frozen section, you can find ice cream and frozen vegetables. Many people go to the supermarket every week to buy food for their home."
           ],
           "id": "reading_1"
         },
@@ -21,40 +21,52 @@
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Where are the fruits and vegetables?",
-              "vn": "Trái cây và rau củ ở đâu?",
+              "question": "Where can you find milk?",
+              "vn": "Bạn có thể tìm thấy sữa ở đâu?",
               "choices": [
-                "Near the front door",
-                "In the cold section",
-                "Outside the store",
-                "Near the cash register"
+                "In the bakery",
+                "In the dairy section",
+                "In the frozen section",
+                "Near the entrance"
               ],
               "id": "mcq_1"
             },
             {
               "questionType": "short-answer",
-              "question": "What is in the cold section?",
-              "vn": "Cái gì ở trong khu vực lạnh?",
+              "question": "What is one example of fruit mentioned?",
+              "vn": "Một ví dụ về trái cây được nhắc đến là gì?",
               "id": "short-answer_1"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "What do you usually buy at the supermarket?",
+              "vn": "Bạn thường mua gì ở siêu thị?",
+              "id": "paragraph_1"
             }
           ]
         },
         {
-          "title": "Food and Drinks",
-          "instruction": "Learn new words for food and drinks.",
-          "description": "Basic vocabulary for items you buy at the store.",
+          "title": "Food and drinks",
+          "instruction": "Learn these common food and drink words.",
+          "description": "These words help you talk about what you eat and drink.",
           "words": [
             {
-              "en": "milk",
-              "vi": "sữa",
-              "meaning_en": "A white drink from cows.",
-              "meaning_vn": "Một loại thức uống màu trắng từ bò."
+              "en": "Apple",
+              "vi": "Táo",
+              "meaning_en": "A round fruit that is red or green.",
+              "meaning_vn": "Một loại trái cây hình tròn màu đỏ hoặc xanh."
             },
             {
-              "en": "apple",
-              "vi": "quả táo",
-              "meaning_en": "A round red or green fruit.",
-              "meaning_vn": "Một loại quả tròn màu đỏ hoặc xanh."
+              "en": "Milk",
+              "vi": "Sữa",
+              "meaning_en": "A white drink from cows.",
+              "meaning_vn": "Một loại đồ uống màu trắng từ bò."
+            },
+            {
+              "en": "Bread",
+              "vi": "Bánh mì",
+              "meaning_en": "Food made from flour and water.",
+              "meaning_vn": "Thực phẩm làm từ bột mì và nước."
             }
           ]
         },
@@ -63,21 +75,27 @@
           "questions": [
             {
               "questionType": "mcq",
-              "question": "What color is milk?",
-              "vn": "Sữa màu gì?",
+              "question": "Which one is a drink?",
+              "vn": "Cái nào là đồ uống?",
               "choices": [
-                "White",
-                "Black",
-                "Blue",
-                "Red"
+                "Apple",
+                "Bread",
+                "Milk",
+                "Cheese"
               ],
               "id": "mcq_2"
             },
             {
               "questionType": "short-answer",
-              "question": "What kind of fruit is round and red or green?",
-              "vn": "Loại quả nào tròn và có màu đỏ hoặc xanh?",
+              "question": "What is bread made from?",
+              "vn": "Bánh mì được làm từ gì?",
               "id": "short-answer_2"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "Write three things you like to eat.",
+              "vn": "Hãy viết ba thứ bạn thích ăn.",
+              "id": "paragraph_2"
             }
           ]
         }
@@ -87,18 +105,18 @@
       "id": "lesson_2",
       "page": [
         {
-          "title": "Talking About Food and Drinks",
-          "instruction": "Learn how to talk about food and drinks.",
-          "description": "Use like and want to talk about food.",
-          "structure": "Subject + like/want + noun",
+          "title": "Talking about food and drinks",
+          "instruction": "Learn how to use nouns for food.",
+          "description": "Some nouns are countable and some are uncountable. We use 'some' for uncountable nouns.",
+          "structure": "Subject + want/need + some + uncountable noun",
           "examples": [
-            "I like apples.",
-            "She wants milk."
+            "I want some milk.",
+            "She needs some bread."
           ],
           "other_structure": [
             {
-              "structure": "Subject + do not like + noun",
-              "examples": "I do not like fish."
+              "structure": "Subject + do not want + any + uncountable noun",
+              "examples": "I do not want any water."
             }
           ]
         },
@@ -107,40 +125,52 @@
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Choose the correct sentence.",
-              "vn": "Chọn câu đúng.",
+              "question": "Which sentence is correct?",
+              "vn": "Câu nào đúng?",
               "choices": [
-                "I like apples.",
-                "I liking apples.",
-                "I likes apples.",
-                "I like apple."
+                "I want some milks.",
+                "I want any milk.",
+                "I want some milk.",
+                "I want a milk."
               ],
               "id": "mcq_3"
             },
             {
               "questionType": "short-answer",
-              "question": "Complete: She ___ milk.",
-              "vn": "Hoàn thành: Cô ấy ___ sữa.",
+              "question": "Do we use 'some' with uncountable nouns?",
+              "vn": "Chúng ta có dùng 'some' với danh từ không đếm được không?",
               "id": "short-answer_3"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "What do you want to drink today?",
+              "vn": "Hôm nay bạn muốn uống gì?",
+              "id": "paragraph_3"
             }
           ]
         },
         {
-          "title": "Uncountable Nouns",
-          "instruction": "Learn more about uncountable nouns.",
-          "description": "Words for things we cannot count easily, like water or rice.",
+          "title": "More uncountable nouns",
+          "instruction": "Learn more about nouns we cannot count.",
+          "description": "We cannot count these items like apples or bananas.",
           "words": [
             {
-              "en": "rice",
-              "vi": "cơm, gạo",
-              "meaning_en": "Small white or brown grains used for food.",
-              "meaning_vn": "Hạt nhỏ màu trắng hoặc nâu dùng làm thức ăn."
+              "en": "Water",
+              "vi": "Nước",
+              "meaning_en": "A clear liquid we drink.",
+              "meaning_vn": "Một loại chất lỏng trong suốt chúng ta uống."
             },
             {
-              "en": "water",
-              "vi": "nước",
-              "meaning_en": "A clear liquid we drink.",
-              "meaning_vn": "Chất lỏng trong suốt chúng ta uống."
+              "en": "Rice",
+              "vi": "Gạo/Cơm",
+              "meaning_en": "Small white grains we cook and eat.",
+              "meaning_vn": "Những hạt nhỏ màu trắng chúng ta nấu và ăn."
+            },
+            {
+              "en": "Sugar",
+              "vi": "Đường",
+              "meaning_en": "A sweet white powder.",
+              "meaning_vn": "Một loại bột màu trắng có vị ngọt."
             }
           ]
         },
@@ -149,21 +179,27 @@
           "questions": [
             {
               "questionType": "mcq",
-              "question": "Which word is an uncountable noun?",
+              "question": "Which is an uncountable noun?",
               "vn": "Từ nào là danh từ không đếm được?",
               "choices": [
-                "Water",
                 "Apple",
-                "Chair",
-                "Car"
+                "Rice",
+                "Banana",
+                "Egg"
               ],
               "id": "mcq_4"
             },
             {
               "questionType": "short-answer",
-              "question": "Is rice countable or uncountable?",
-              "vn": "Gạo là đếm được hay không đếm được?",
+              "question": "Is sugar sweet?",
+              "vn": "Đường có ngọt không?",
               "id": "short-answer_4"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "List two foods that are uncountable.",
+              "vn": "Liệt kê hai loại thực phẩm không đếm được.",
+              "id": "paragraph_4"
             }
           ]
         }
@@ -173,49 +209,10 @@
       "id": "lesson_3",
       "page": [
         {
-          "title": "Rules With Uncountable Nouns",
-          "instruction": "Learn how to use uncountable nouns correctly.",
-          "description": "Do not use a or an before uncountable nouns.",
-          "structure": "Subject + have + uncountable noun",
-          "examples": [
-            "I have some water.",
-            "Do you have any rice?"
-          ],
-          "other_structure": [
-            {
-              "structure": "Subject + do not have + any + uncountable noun",
-              "examples": "I do not have any water."
-            }
-          ]
-        },
-        {
-          "title": "Grammar Check",
-          "questions": [
-            {
-              "questionType": "mcq",
-              "question": "Choose the correct sentence.",
-              "vn": "Chọn câu đúng.",
-              "choices": [
-                "I have some water.",
-                "I have a water.",
-                "I have waters.",
-                "I has some water."
-              ],
-              "id": "mcq_5"
-            },
-            {
-              "questionType": "short-answer",
-              "question": "Complete: I do not have ___ rice.",
-              "vn": "Hoàn thành: Tôi không có chút gạo nào.",
-              "id": "short-answer_5"
-            }
-          ]
-        },
-        {
-          "title": "Supermarket Goods",
-          "instruction": "Listen to the dialogue about shopping.",
-          "passage": "Hello. I want some milk and some rice, please. Here you go. Thank you.",
-          "speed": 0.8,
+          "title": "Supermarket goods",
+          "instruction": "Listen to the list of items.",
+          "passage": "I am at the supermarket. I need some rice, some milk, and some sugar. I do not need any bread today.",
+          "speed": 0.5,
           "gender": "female",
           "id": "listening_1"
         },
@@ -224,21 +221,81 @@
           "questions": [
             {
               "questionType": "mcq",
-              "question": "What does the speaker want?",
-              "vn": "Người nói muốn gì?",
+              "question": "What does the speaker need?",
+              "vn": "Người nói cần gì?",
               "choices": [
-                "Milk and rice",
-                "Apples and water",
-                "Fish and bread",
-                "Tea and coffee"
+                "Bread",
+                "Rice",
+                "Apples",
+                "Eggs"
+              ],
+              "id": "mcq_5"
+            },
+            {
+              "questionType": "short-answer",
+              "question": "Does she need bread?",
+              "vn": "Cô ấy có cần bánh mì không?",
+              "id": "short-answer_5"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "What items do you need from the store?",
+              "vn": "Bạn cần những món đồ gì từ cửa hàng?",
+              "id": "paragraph_5"
+            }
+          ]
+        },
+        {
+          "title": "Nutrition facts",
+          "instruction": "Learn about what is inside your food.",
+          "description": "These words describe the parts of food that give us energy.",
+          "words": [
+            {
+              "en": "Protein",
+              "vi": "Chất đạm",
+              "meaning_en": "Something in meat and eggs that helps you grow.",
+              "meaning_vn": "Thứ có trong thịt và trứng giúp bạn lớn lên."
+            },
+            {
+              "en": "Fat",
+              "vi": "Chất béo",
+              "meaning_en": "An oily part of food.",
+              "meaning_vn": "Một phần có dầu trong thực phẩm."
+            },
+            {
+              "en": "Vitamins",
+              "vi": "Vitamin",
+              "meaning_en": "Good things in fruit and vegetables for health.",
+              "meaning_vn": "Những thứ tốt trong trái cây và rau củ cho sức khỏe."
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary Check",
+          "questions": [
+            {
+              "questionType": "mcq",
+              "question": "What helps you grow?",
+              "vn": "Cái gì giúp bạn lớn lên?",
+              "choices": [
+                "Sugar",
+                "Protein",
+                "Water",
+                "Rice"
               ],
               "id": "mcq_6"
             },
             {
               "questionType": "short-answer",
-              "question": "Does the speaker want milk?",
-              "vn": "Người nói có muốn sữa không?",
+              "question": "Where can you find vitamins?",
+              "vn": "Bạn có thể tìm thấy vitamin ở đâu?",
               "id": "short-answer_6"
+            },
+            {
+              "questionType": "paragraph",
+              "question": "Why is healthy food important?",
+              "vn": "Tại sao thực phẩm lành mạnh lại quan trọng?",
+              "id": "paragraph_6"
             }
           ]
         }
@@ -248,63 +305,23 @@
       "id": "lesson_4",
       "page": [
         {
-          "title": "Nutrition Facts",
-          "instruction": "Learn words about nutrition.",
-          "description": "Words for what is inside our food.",
-          "words": [
-            {
-              "en": "protein",
-              "vi": "chất đạm",
-              "meaning_en": "Something in food that helps us grow strong.",
-              "meaning_vn": "Chất trong thức ăn giúp chúng ta khỏe mạnh."
-            },
-            {
-              "en": "vitamins",
-              "vi": "vitamin",
-              "meaning_en": "Things in food that keep our body healthy.",
-              "meaning_vn": "Những chất trong thức ăn giữ cơ thể khỏe mạnh."
-            }
-          ]
-        },
-        {
-          "title": "Vocabulary Check",
-          "questions": [
-            {
-              "questionType": "mcq",
-              "question": "What helps us grow strong?",
-              "vn": "Cái gì giúp chúng ta lớn mạnh?",
-              "choices": [
-                "Protein",
-                "Plastic",
-                "Paper",
-                "Metal"
-              ],
-              "id": "mcq_7"
-            },
-            {
-              "questionType": "short-answer",
-              "question": "What keeps our body healthy?",
-              "vn": "Cái gì giữ cơ thể chúng ta khỏe mạnh?",
-              "id": "short-answer_7"
-            }
-          ]
-        },
-        {
-          "title": "Nutrition Project",
+          "title": "Nutrition facts project",
           "instruction": "Present the nutrition facts of some foods.",
           "presentation": {
             "goal": "Presenting nutrition facts of some foods",
             "tips": [
-              "This food has protein.",
-              "It is good for you."
+              "This food has some protein.",
+              "It does not have much fat.",
+              "It is healthy for me."
             ]
           },
           "vn": "Trình bày thông tin dinh dưỡng của một số loại thực phẩm.",
           "planning": {
-            "goal": "Learn about the nutrition facts of some foods",
+            "goal": "Learn about the nutrition facts of some foods.",
             "steps": [
-              "Choose two healthy foods.",
-              "Find out their protein and vitamins."
+              "Choose two foods you like.",
+              "Look at the label on the package.",
+              "Write down the protein and fat content."
             ]
           },
           "id": "project_1"
