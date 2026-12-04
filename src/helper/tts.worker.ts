@@ -3,12 +3,21 @@ import { KokoroTTS } from "kokoro-js";
 import type { Listening } from "../types/listening";
 
 let ttsPromise: Promise<KokoroTTS> | null = null;
+const modelWaiters = new Set<number>();
 
 function getTTS(): Promise<KokoroTTS> {
   if (!ttsPromise) {
     ttsPromise = KokoroTTS.from_pretrained(
       "onnx-community/Kokoro-82M-v1.0-ONNX",
-      { dtype: "q8", device: "wasm" }
+      {
+        dtype: "q8",
+        device: "wasm",
+        progress_callback: (progress) => {
+          for (const id of modelWaiters) {
+            self.postMessage({ id, type: "model-progress", progress });
+          }
+        },
+      }
     ).catch((err) => {
       ttsPromise = null;
       throw err;
@@ -128,6 +137,7 @@ self.onmessage = async (e: MessageEvent) => {
     listening?: Listening;
   };
 
+  modelWaiters.add(id);
   try {
     if (type === "preload") {
       await getTTS();
@@ -153,5 +163,7 @@ self.onmessage = async (e: MessageEvent) => {
     self.postMessage({ id, type: "result", blob });
   } catch (err) {
     self.postMessage({ id, type: "error", message: String(err) });
+  } finally {
+    modelWaiters.delete(id);
   }
 };

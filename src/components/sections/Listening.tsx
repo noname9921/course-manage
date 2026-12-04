@@ -1,7 +1,7 @@
 import type { ListeningProps } from "../../types/listening"
 import { useAudio } from "../../hooks/useAudio"
 import { useState, useEffect, useRef } from "react"
-import { getAudioUrl } from "../../helper/tts"
+import { getAudioUrl, type TtsProgress } from "../../helper/tts"
 import { Pause, Play, ChevronUp, Volume2Icon } from "lucide-react"
 import { ProgressBar } from "../ProgressBar"
 
@@ -12,9 +12,22 @@ function processTime(s: number): string {
 }
 
 type AudioGeneration =
-  | { key: string, status: "loading", progress?: { done: number, total: number } }
+  | { key: string, status: "loading", progress?: TtsProgress }
   | { key: string, status: "ready", url: string }
   | { key: string, status: "error", message: string }
+
+function loadingMessage(progress?: TtsProgress): string {
+  if (!progress) return "Loading the speech model from Hugging Face. The first download may take a while."
+  if (progress.phase === "generation") {
+    return `Generating audio (${progress.done}/${progress.total})...`
+  }
+  if (progress.status === "progress" && progress.percent !== undefined) {
+    return `Downloading speech model (${Math.round(progress.percent)}%)${progress.file ? `: ${progress.file}` : ""}`
+  }
+  if (progress.status === "ready") return "Speech model ready; preparing audio..."
+  if (progress.status === "done") return `Downloaded ${progress.file ?? "model file"}; loading model...`
+  return `Preparing speech model${progress.file ? `: ${progress.file}` : ""}...`
+}
 
 export function Listening(props: ListeningProps) {
   const { listening } = props
@@ -46,8 +59,8 @@ export function Listening(props: ListeningProps) {
 
   useEffect(() => {
     let cancelled = false
-    getAudioUrl(listening, (done, total) => {
-      if (!cancelled) setGeneration({ key: requestKey, status: "loading", progress: { done, total } })
+    getAudioUrl(listening, (progress) => {
+      if (!cancelled) setGeneration({ key: requestKey, status: "loading", progress })
     })
       .then((audioUrl) => {
         if (!cancelled) setGeneration({ key: requestKey, status: "ready", url: audioUrl })
@@ -98,9 +111,7 @@ export function Listening(props: ListeningProps) {
           </div>
           {loading && (
             <p role="status" className="my-2 text-sm text-sky-800">
-              {progress
-                ? `Generating audio (${progress.done}/${progress.total})...`
-                : "Preparing audio. The first generation may take a while."}
+              {loadingMessage(progress)}
             </p>
           )}
           {error && (
